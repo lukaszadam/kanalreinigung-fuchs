@@ -1,87 +1,99 @@
 export const koenigstein = {
   meta: {
-    title: "Rohrreinigung Königstein im Taunus – Schnell & Fair | Kanal Fuchs",
+    title: "Rohrreinigung Königstein im Taunus – 24/7 Notdienst | Kanal Fuchs",
     description:
-      "Rohrreinigung Königstein: Kanal Fuchs – verstopfter Abfluss, Toilette, Kanalspülung & Kamera-Inspektion. Faire Preise, 24/7 Notdienst, meist in 30–60 Min vor Ort. Tel: 06003/8276464",
+      "Rohrreinigung Königstein: verstopfter Abfluss, WC, Dusche oder Spülbecken? Kanal Fuchs löst Verstopfungen schnell und ohne Chemie. Faire Preise, 24/7 Notdienst. Tel: 06003/8276464",
     canonical: "https://kanal-fuchs.de/rohrreinigung-koenigstein/",
   },
 
   hero: {
-    heading: "Rohrreinigung Königstein im Taunus",
+    heading: "Rohrreinigung Königstein im Taunus – 24/7 Notdienst bei verstopftem Abfluss",
     subtext:
-      "Verstopfter Abfluss? Wir sind meist innerhalb von 30 bis 60 Minuten bei Ihnen. Schnell, sauber, erledigt – mit fairen Preisen und ohne böse Überraschungen auf der Rechnung.",
+      "Haare und Seife im Bad, Fett und Kalk in der Küche oder ein verstopftes WC – wir lösen die Verstopfung schnell, sauber und ohne aggressive Chemie.",
     phone: "060038276464",
     phoneDisplay: "06003/8276464",
   },
 
   intro: {
-    heading: "Rohrreinigung Königstein – Schnell. Sauber. Erledigt.",
+    heading: "Rohrreinigung Königstein – schnell, sauber & ohne Chemie",
     paragraphs: [
-      "Abfluss läuft nicht mehr ab, Toilette verstopft, unangenehmer Geruch aus dem Rohr oder Wasser läuft zurück? Kommt Ihnen bekannt vor? Dann rufen Sie jetzt an.",
-      "Wir von Kanal Fuchs sind Ihr lokaler Partner in Königstein und dem Hochtaunuskreis. Kein langes Warten, kein Stundentakt – wir lösen das Problem schnell und dauerhaft.",
-      "Auch abends, am Wochenende und an Feiertagen. <strong>24/7 Notdienst</strong> für Königstein und Umgebung.",
+      "Abfluss läuft nicht mehr ab, Toilette verstopft, unangenehmer Geruch aus dem Rohr oder Wasser drückt zurück? Kommt Ihnen bekannt vor? Dann rufen Sie jetzt an.",
+      "Wir von Kanal Fuchs sind Ihr Partner für die <strong>Rohrreinigung in Königstein</strong> und im Hochtaunuskreis. Ob Haare und Seife im Badabfluss, Fett und Kalk in der Küche oder ein verstopftes WC – wir lösen die Verstopfung schnell und dauerhaft, schonend für Ihre Rohre und ohne aggressive Chemie. Kein langes Warten, kein Stundentakt.",
+      "Auch abends, am Wochenende und an Feiertagen: <strong>24/7 Notdienst</strong> für Königstein und Umgebung.",
     ],
+    kanalHint: {
+      title: "Problem im Außen- oder Grundstücksbereich?",
+      text: "Verstopfter Außenkanal, Wurzeleinwuchs oder Rückstau im Keller? Das übernimmt unsere",
+      link: { href: "/kanalreinigung-koenigstein/", label: "Kanalreinigung Königstein →" },
+    },
     image: {
       src: "/reinigung/rohrreinigung-vorher-nachher.webp",
       alt: "Rohrreinigung Königstein – Kanal Fuchs",
     },
   },
 
-  blackBanner: "24/7 NOTDIENST KÖNIGSTEIN – MEIST INNERHALB VON 60 MINUTEN VOR ORT",
+  blackBanner: "24/7 NOTDIENST FÜR KÖNIGSTEIN – AUCH ABENDS, AM WOCHENENDE & AN FEIERTAGEN",
 
   services: {
     heading: "Was wir in Königstein für Sie machen",
     cards: [
       {
         icon: "🚿",
-        title: "Rohrreinigung – Küche, Bad & Toilette",
-        text: "Ob verstopftes Waschbecken, blockierte Dusche oder überlaufendes WC – wir lösen die Verstopfung schnell und materialschonend. Mit Spirale oder Hochdruckspülung, je nach Situation.",
-      },
-      {
-        icon: "💧",
-        title: "Kanalspülung – Außenleitungen & Fallrohre",
-        text: "Für Außenleitungen und Fallrohre setzen wir auf Hochdruckspülung. Ablagerungen, Fett und Schlamm werden vollständig entfernt – nicht nur an der Engstelle, sondern entlang der gesamten Leitung.",
-      },
-      {
-        icon: "📡",
-        title: "Kamera-Inspektion",
-        text: "Wir sehen, was wirklich Sache ist. Mit unserer Kamera schauen wir direkt in Ihre Leitung – ohne aufgraben zu müssen. Risse, Wurzeleinwuchs oder Versatz werden präzise lokalisiert und dokumentiert.",
-        link: { href: "/tv-kanalinspektion/", label: "Mehr zur TV-Inspektion →" },
+        title: "Abflussreinigung – Küche, Bad & Toilette",
+        text: "Ob verstopftes Waschbecken, blockierte Dusche, volllaufende Badewanne oder überlaufendes WC – wir lösen die Verstopfung schnell und materialschonend, mit Spirale oder Hochdruckspülung, je nach Situation. Typische Ursachen wie Haar- und Seifenpfropfen im Siphon oder Fett- und Kalkablagerungen im Spülbecken-Ablauf beseitigen wir gründlich.",
       },
       {
         icon: "🔧",
         title: "Entstopfung – schnell und dauerhaft",
-        text: "Wir behandeln die Ursache, nicht nur das Symptom. Nach unserer Entstopfung läuft Ihr Abfluss wieder frei – und bleibt es auch. Bei wiederkehrenden Problemen empfehlen wir eine Kamerainspektion zur genauen Ursachenklärung.",
+        text: "Wir behandeln die Ursache, nicht nur das Symptom. Nach unserer Entstopfung läuft Ihr Abflussrohr wieder frei – und bleibt es auch. Bei wiederkehrenden Problemen empfehlen wir eine Kamerainspektion zur genauen Ursachenklärung.",
       },
       {
-        icon: "🌿",
-        title: "Wurzelfräsen im Kanal",
-        text: "Königsteins Baumbestand ist wunderschön – aber Feinwurzeln dringen in Leitungen ein und blockieren sie von innen. Mit der rotierenden Fräse entfernen wir den Einwuchs vollständig, ohne zu graben.",
-        link: { href: "/wurzelfraesen-kanal/", label: "Mehr erfahren →" },
-      },
-      {
-        icon: "🛡️",
-        title: "Dichtheitsprüfung",
-        text: "Viele Leitungen in Königsteins Altbauten und Villen sind sanierungsbedürftig – oft unbemerkt. Die Dichtheitsprüfung nach SÜVO ist in Hessen Pflicht und gibt Ihnen Klarheit. Wir erledigen Prüfung, Protokoll und Zertifikat.",
-        link: { href: "/dichtheitspruefung/", label: "Mehr erfahren →" },
+        icon: "🛁",
+        title: "Sanitär & Fallrohre",
+        text: "Von einzelnen Sanitärobjekten bis zum Fallrohr: Für die <strong>Abflussreinigung in Königstein</strong> reinigen wir Ablaufleitungen im ganzen Haushalt – sauber, zuverlässig und auf Wunsch mit Kamerakontrolle. So verhindern wir, dass aus einer beginnenden Verstopfung ein Rückstau wird.",
       },
     ],
   },
 
-  extendedServices: {
+  methods: {
+    heading: "Rohrreinigung ist nicht gleich Rohrreinigung",
+    intro:
+      "Viele greifen bei einer <strong>Rohrverstopfung in Königstein</strong> zuerst zum chemischen Rohrreiniger. Das kann kurzfristig helfen, löst das Problem aber oft nicht – und greift Rohre und Dichtungen an. Wir setzen auf mechanische und physikalische Verfahren:",
+    items: [
+      { title: "Mechanische Spiraltechnik", text: "für punktuelle Verstopfungen in Abfluss- und Fallleitungen" },
+      { title: "Hochdruckspülung", text: "für flächige Fett-, Seifen- und Kalkablagerungen" },
+      { title: "Kamerakontrolle auf Wunsch", text: "wir prüfen, ob die Leitung wieder frei ist" },
+    ],
+    outro:
+      "So wissen Sie hinterher genau, dass das Problem wirklich behoben ist – statt nur oberflächlich kaschiert.",
+  },
+
+  outdoor: {
+    heading: "Mehr als Rohrreinigung – auch im Außenbereich",
+    subtext:
+      "Nicht jedes Problem liegt im Haus. Für den Grundstücks- und Kanalbereich in Königstein bieten wir folgende Leistungen – Details auf der jeweiligen Seite:",
+    items: [
+      { title: "Kanalreinigung Königstein", text: "Grund- und Hauptleitungen, Hochdruckspülung, Rückstauschutz", href: "/kanalreinigung-koenigstein/" },
+      { title: "Wurzelfräsen", text: "Beseitigung von Wurzeleinwuchs, mit Kameraprüfung", href: "/wurzelfraesen-kanal/" },
+      { title: "Kamerainspektion / TV-Inspektion", text: "Zustand der Leitung sichtbar machen, mit Befundbericht", href: "/tv-kanalinspektion/" },
+      { title: "Dichtheitsprüfung", text: "fachgerechte Prüfung mit dokumentiertem Protokoll", href: "/dichtheitspruefung/" },
+    ],
+  },
+
+  whyUs: {
     heading: "Warum Kanal Fuchs für Königstein?",
     subtext:
       "Soforteinsatz, faire Preise und echte Ortskenntnis – so arbeiten wir in Königstein im Taunus.",
     cards: [
       {
         icon: "⚡",
-        title: "Soforteinsatz – auch abends & am Wochenende",
-        text: "Wir sind in Königstein und Umgebung unterwegs – in der Regel innerhalb einer Stunde vor Ort. Notfall ist Notfall, egal ob abends, am Wochenende oder an Feiertagen.",
+        title: "Schnell vor Ort – auch abends & am Wochenende",
+        text: "Wir sind im Hochtaunuskreis unterwegs und bei einem akuten Notfall so schnell wie möglich bei Ihnen – in der Regel noch am selben Tag. Notfall ist Notfall, egal ob abends, am Wochenende oder an Feiertagen.",
       },
       {
         icon: "💶",
         title: "Faire Preise – keine bösen Überraschungen",
-        text: "Wir nennen Ihnen vor dem Einsatz einen fairen Preis. Kein Stundentakt, kein Rätselraten. Was wir vereinbaren, steht auf der Rechnung – nichts anderes.",
+        text: "Wir nennen Ihnen vor dem Einsatz einen klaren Preis. Kein Stundentakt, kein Rätselraten. Was wir vereinbaren, steht auf der Rechnung – nichts anderes.",
       },
       {
         icon: "📍",
@@ -91,33 +103,28 @@ export const koenigstein = {
       {
         icon: "🛠️",
         title: "Modernste Technik",
-        text: "Hochdruckspülung für Ablagerungen, mechanische Spirale für Blockaden, Kamera-Inspektion für die Ursachenklärung – wir haben die richtige Technik für jede Situation dabei.",
+        text: "Hochdruckspülung für Ablagerungen, mechanische Spirale für Blockaden, Kamera-Inspektion für die Ursachenklärung – die richtige Technik für jede Situation.",
       },
       {
         icon: "🏥",
         title: "Für Privat & Gewerbe",
         text: "Ob Privathaushalt, Klinik oder Kureinrichtung – wir sind zuverlässig und diskret. Ausfälle kann sich keiner leisten, deshalb arbeiten wir schnell und sauber.",
       },
-      {
-        icon: "⭐",
-        title: "Top-Bewertungen",
-        text: "Unsere Kunden im Hochtaunuskreis vertrauen uns seit Jahren. Top-Bewertungen von Haushalten und Betrieben – weil wir halten, was wir versprechen.",
-      },
     ],
   },
 
   ortsteile: {
-    heading: "Wir kennen Königstein – wirklich.",
+    heading: "Wir kennen Königstein – wirklich",
     subtext:
-      "Königstein im Taunus ist kein gewöhnlicher Ort. Seit 1935 trägt die Stadt das Prädikat \"Heilklimatischer Kurort\". Villen, Altbauten, Kliniken und gepflegte Häuser – hier muss alles funktionieren.",
+      "Königstein im Taunus ist kein gewöhnlicher Ort. Seit 1935 trägt die Stadt das Prädikat „Heilklimatischer Kurort“. Villen, Altbauten, Kliniken und gepflegte Häuser – hier muss alles funktionieren.",
     items: [
       {
         name: "Königstein Kernstadt",
-        text: "Ältere Villen und Bestandsbauten in der Altstadt und rund um den Kurpark haben oft veraltete Rohrsysteme, die besondere Sorgfalt brauchen. Wir kennen diese Eigenheiten.",
+        text: "Ältere Villen und Bestandsbauten in der Altstadt und rund um den Kurpark haben oft veraltete Rohrsysteme, in denen sich Kalk und Ablagerungen sammeln. Wir kennen diese Eigenheiten.",
       },
       {
         name: "Falkenstein",
-        text: "Hanglagen stellen andere Anforderungen an die Abwasserführung als flache Grundstücke. Wir haben die Erfahrung und Technik für anspruchsvolle Situationen.",
+        text: "Hanglagen stellen andere Anforderungen an die Abwasserführung als flache Grundstücke. Wir haben Erfahrung und Technik für anspruchsvolle Situationen.",
       },
       {
         name: "Mammolshain",
@@ -125,41 +132,15 @@ export const koenigstein = {
       },
       {
         name: "Schneidhain",
-        text: "Für Haushalte und Betriebe in Schneidhain bieten wir den gleichen schnellen Service wie in der Kernstadt – ohne Aufpreis für die Anfahrt.",
+        text: "Für Haushalte und Betriebe in Schneidhain bieten wir denselben schnellen Service wie in der Kernstadt – ohne Aufpreis für die Anfahrt.",
       },
       {
         name: "Kliniken & Kureinrichtungen",
-        text: "Zuverlässige Partner für Einrichtungen, bei denen Ausfälle nicht tolerierbar sind. Wir arbeiten schnell, sauber und diskret.",
+        text: "Zuverlässiger Partner für Einrichtungen, bei denen Ausfälle nicht tolerierbar sind. Wir arbeiten schnell, sauber und diskret.",
       },
       {
         name: "Umgebung Hochtaunuskreis",
         text: "Sie sind unsicher, ob wir zu Ihnen kommen? Rufen Sie einfach an – wir sind im gesamten Hochtaunuskreis für Sie da.",
-      },
-    ],
-  },
-
-  whyUs: {
-    heading: "Warum Kanal Fuchs für Ihre Rohrreinigung in Königstein?",
-    items: [
-      {
-        icon: "⚡",
-        title: "Schnell vor Ort",
-        text: "Wir sind im Hochtaunuskreis unterwegs und bei einem akuten Notfall meist innerhalb von 30 bis 60 Minuten in Königstein bei Ihnen. Kein langes Warten.",
-      },
-      {
-        icon: "💶",
-        title: "Faire Preise",
-        text: "Vor dem Einsatz nennen wir Ihnen einen klaren Preis. Kein Stundentakt, keine versteckten Kosten. Was wir vereinbaren, steht auf der Rechnung.",
-      },
-      {
-        icon: "🎓",
-        title: "Echte Ortskenntnis",
-        text: "Wir kennen die Besonderheiten von Königstein: Villen mit alten Rohrsystemen, Hanglagen mit spezieller Abwasserführung, Kliniken mit hohen Anforderungen.",
-      },
-      {
-        icon: "⏱️",
-        title: "Immer erreichbar",
-        text: "24/7, 365 Tage im Jahr – unser Telefon ist immer besetzt. Notfall ist Notfall, wir fahren sofort los.",
       },
     ],
   },
@@ -171,27 +152,32 @@ export const koenigstein = {
       {
         question: "Wie schnell sind Sie in Königstein vor Ort?",
         answer:
-          "In der Regel innerhalb einer Stunde – wir sind in Königstein und Umgebung unterwegs. Bei akuten Notfällen priorisieren wir die Anfahrt entsprechend.",
+          "Wir sind im Hochtaunuskreis unterwegs und kommen bei einem Notfall so schnell wie möglich – in der Regel noch am selben Tag. Rufen Sie an, wir nennen Ihnen gleich am Telefon einen realistischen Zeitrahmen.",
       },
       {
         question: "Was kostet eine Rohrreinigung in Königstein?",
         answer:
-          "Wir nennen Ihnen vor dem Einsatz einen fairen Preis. Kein Stundentakt, kein Rätselraten. Die Kosten hängen vom Aufwand ab – wir klären das kurz am Telefon oder direkt vor Ort, bevor wir beginnen.",
+          "Das hängt vom Aufwand und der Art der Verstopfung ab. Wir nennen Ihnen vor Ort einen klaren Preis, bevor wir anfangen – ohne versteckte Kosten.",
       },
       {
         question: "Sind Sie auch nachts und am Wochenende erreichbar?",
         answer:
-          "Ja. Notfall ist Notfall – wir sind <strong>24/7</strong> erreichbar, auch an Feiertagen. Unser Notruf ist an 365 Tagen im Jahr besetzt.",
+          "Ja. Kein Anrufbeantworter, keine Weiterleitung – direkt ein Fachmann. Auch nachts und an Feiertagen.",
       },
       {
         question: "Darf ich Rohrreiniger aus dem Baumarkt verwenden?",
         answer:
-          "Wir raten dringend davon ab. Wenn das Rohr komplett blockiert ist, steht die ätzende Chemikalie im Becken, greift Ihre Rohre an und erzeugt extreme Hitze. Rufen Sie uns lieber direkt – wir lösen das Problem materialschonend und dauerhaft.",
+          "Davon raten wir ab. Chemische Reiniger lösen das Problem oft nur kurzfristig, können Rohre und Dichtungen angreifen und belasten die Umwelt. Eine mechanische Abflussreinigung ist gründlicher und nachhaltiger.",
+      },
+      {
+        question: "Mein Abfluss riecht unangenehm – was tun?",
+        answer:
+          "Unangenehme Gerüche deuten oft auf Ablagerungen oder einen defekten Geruchsverschluss hin. Eine Kamerainspektion zeigt die Ursache – oft lässt sich das Problem schnell und günstig beheben.",
       },
       {
         question: "Bieten Sie auch TV-Kanalinspektion in Königstein an?",
         answer:
-          "Ja – besonders bei älteren Villen und Bestandsbauten in Königstein ist das sinnvoll. Mit unserer Kamera finden wir Risse, Wurzeleinwuchs oder Muffenversatz, ohne Wände aufzustemmen oder zu graben.",
+          "Ja. Mit der TV-Kamera prüfen wir den Zustand Ihrer Leitung und lokalisieren Risse, Wurzeleinwuchs oder Versatz – ohne aufzugraben, mit dokumentiertem Befund. Mehr dazu unter <a href=\"/tv-kanalinspektion/\" style=\"color: #E85D1C; font-weight: 600;\">TV-Kanalinspektion</a>.",
       },
     ],
   },
@@ -201,7 +187,7 @@ export const koenigstein = {
     text: "Rufen Sie uns an:",
     phone: "060038276464",
     phoneDisplay: "06003 / 8276464",
-    contactLink: "oder nutzen Sie unser Kontaktformular",
+    contactLink: "oder nutzen Sie unser Kontaktformular – Notdienst 24/7",
   },
 
   contact: {
