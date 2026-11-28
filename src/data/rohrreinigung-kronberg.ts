@@ -1,26 +1,30 @@
 export const kronberg = {
   meta: {
-    title: "Rohrreinigung Kronberg im Taunus – Schnell & Fair | Kanal Fuchs",
+    title: "Rohrreinigung Kronberg im Taunus – 24/7 Notdienst | Kanal Fuchs",
     description:
-      "Rohrreinigung Kronberg: Kanal Fuchs – verstopfte Toiletten, Küchenspülen & Hauptleitungen im Hochtaunuskreis. Rohrschonende Technik, transparente Preise, 24/7 Notdienst. Tel: 06003/8276464",
+      "Rohrreinigung Kronberg: verstopfter Abfluss, WC, Dusche oder Spülbecken? Kanal Fuchs löst Rohrverstopfungen schnell und ohne Chemie. Faire Preise, 24/7 Notdienst. Tel: 06003/8276464",
     canonical: "https://kanal-fuchs.de/rohrreinigung-kronberg/",
   },
 
   hero: {
-    heading: "Rohrreinigung Kronberg im Taunus",
+    heading: "Rohrreinigung Kronberg im Taunus – 24/7 Notdienst bei verstopftem Abfluss",
     subtext:
-      "Wenn das Wasser steht, zählt jede Minute. Wir von Kanal Fuchs sind Ihr lokaler Partner in Kronberg und dem Hochtaunuskreis. Wir lösen Ihr Abflussproblem – ohne langes Gerede, sondern mit schneller Handwerksarbeit.",
+      "Abfluss verstopft, Toilette läuft über, Dusche staut zurück? Wir lösen Ihr Abflussproblem schnell, sauber und ohne aggressive Chemie.",
     phone: "060038276464",
     phoneDisplay: "06003/8276464",
   },
 
   intro: {
-    heading: "Ihr Rohrreiniger für Kronberg: Schnell, sauber & fair",
+    heading: "Ihr Rohrreiniger für Kronberg: schnell, sauber & fair",
     paragraphs: [
-      "Kronberg im Taunus ist eine gewachsene Stadt mit vielen Altbauten, Villen und historischen Gebäuden. Gerade ältere Leitungsnetze neigen zu Ablagerungen, Wurzeleinwuchs und Engstellen.",
-      "Unsere <strong>Rohrreinigung</strong> ist in wenigen Minuten bei Ihnen. Wir reinigen Abflüsse, Rohre und Kanäle in Privathaushalten, Mehrfamilienhäusern und Gewerbebetrieben im gesamten Stadtgebiet.",
-      "Ob Hochdruckspülung, Kamerainspektion oder Wurzelfräsen – wir haben die passende Lösung für jede Situation und sind rund um die Uhr für Sie erreichbar.",
+      "Wenn das Wasser steht, zählt jede Minute. Abfluss läuft nicht mehr ab, die Toilette läuft über, die Dusche staut zurück? Wir von Kanal Fuchs sind Ihr Partner für die <strong>Rohrreinigung in Kronberg</strong> und im Hochtaunuskreis – wir lösen Ihr Abflussproblem ohne langes Gerede, mit schneller Handwerksarbeit.",
+      "Kronberg im Taunus ist eine gewachsene Stadt mit vielen Altbauten, Villen und historischen Gebäuden. Gerade ältere Leitungsnetze neigen zu Ablagerungen aus Fett, Haaren, Seife und Kalk, zu Engstellen und Wurzeleinwuchs. Wir reinigen Abflüsse und Rohre in Privathaushalten, Mehrfamilienhäusern und Gewerbebetrieben – schonend für Ihre Rohre und ohne aggressive Chemie, rund um die Uhr.",
     ],
+    kanalHint: {
+      title: "Problem im Außen- oder Grundstücksbereich?",
+      text: "Verstopfter Außenkanal, Wurzeleinwuchs oder Rückstau im Keller? Das übernimmt unsere",
+      link: { href: "/kanalreinigung-koenigstein/", label: "Kanalreinigung im Hochtaunus →" },
+    },
     image: {
       src: "/reinigung/rohrreinigung-vorher-nachher.webp",
       alt: "Rohrreinigung Kronberg – Kanal Fuchs",
@@ -39,48 +43,61 @@ export const kronberg = {
     cards: [
       {
         icon: "🚿",
-        title: "Verstopfte Toiletten, Duschen & Waschbecken",
-        text: "WC läuft über, Dusche staut zurück, Waschbecken läuft nicht mehr ab? Das sind die häufigsten Notfälle in Kronberger Haushalten. Wir lösen die Blockade schnell und materialschonend – mit Spirale oder Hochdruckspülung, je nachdem was nötig ist.",
-      },
-      {
-        icon: "💧",
-        title: "Gluckernde Rohre & üble Gerüche",
-        text: "Wenn Rohre gluckern oder es nach Abwasser riecht, deutet das auf eine Teilblockade oder ein Belüftungsproblem hin. Wir finden die Ursache, reinigen die Leitung und sorgen dafür, dass die Gerüche dauerhaft verschwinden.",
+        title: "Verstopfte Toilette, Dusche & Waschbecken",
+        text: "WC läuft über, die Dusche staut zurück, das Waschbecken läuft nicht mehr ab? Das sind die häufigsten Notfälle in Kronberger Haushalten – meist durch Haar- und Seifenpfropfen im Siphon oder Kalkablagerungen. Wir lösen die Verstopfung schnell und materialschonend, mit Spirale oder Hochdruckspülung, je nachdem was nötig ist. Auch die volllaufende Badewanne bekommen wir zuverlässig frei.",
       },
       {
         icon: "🍳",
         title: "Verstopfte Küchenspüle",
-        text: "Fett- und Essensreste sind die häufigste Ursache für verstopfte Küchenabflüsse. Sie setzen sich über Monate ab und verengen das Rohr von innen. Unsere Hochdruckspülung entfernt die Ablagerungen vollständig – nicht nur an der Verstopfung, sondern entlang der gesamten Leitung.",
+        text: "Fett- und Essensreste sind die häufigste Ursache für einen verstopften Küchenabfluss. Sie setzen sich über Monate im Spülbecken-Siphon ab und verengen das Rohr von innen. Unsere Hochdruckspülung entfernt die Ablagerungen vollständig – nicht nur an der Engstelle, sondern entlang der gesamten Leitung.",
       },
       {
-        icon: "🔧",
-        title: "Hauptleitung & Fallrohr",
-        text: "Probleme in der Hauptleitung oder dem Fallrohr betreffen das gesamte Gebäude. Wir reinigen Außen- und Innenleitungen, prüfen bei Bedarf per Kamera und beheben die Ursache – nicht nur das Symptom.",
+        icon: "💧",
+        title: "Gluckernde Rohre & üble Gerüche",
+        text: "Wenn Rohre gluckern oder es nach Abwasser riecht, deutet das auf eine Teilblockade oder ein Belüftungsproblem hin – oft ein Vorbote von Rückstau. Wir finden die Ursache, reinigen die Leitung und sorgen dafür, dass die Gerüche dauerhaft verschwinden.",
       },
       {
-        icon: "🌿",
-        title: "Wurzelfräsen im Kanal",
-        text: "Kronbergs Baumbestand ist wunderschön – aber Feinwurzeln dringen über Jahre in Muffenverbindungen ein und blockieren Leitungen von innen. Mit der rotierenden Fräse entfernen wir den Einwuchs vollständig, ohne zu graben.",
-        link: { href: "/wurzelfraesen-kanal/", label: "Mehr erfahren →" },
-      },
-      {
-        icon: "📡",
-        title: "TV-Kanalinspektion",
-        text: "Mit unserer Kamera schauen wir direkt in Ihre Leitung – ohne Aufgraben. So finden wir Risse, Versatz oder Einwuchs präzise und dokumentieren das Ergebnis. Ideal für ältere Gebäude in Kronberg, bei denen die Leitungshistorie unklar ist.",
-        link: { href: "/tv-kanalinspektion/", label: "Mehr zur TV-Inspektion →" },
+        icon: "🛁",
+        title: "Abflussreinigung – Sanitär & Fallrohr",
+        text: "Von einzelnen Sanitärobjekten bis zum Fallrohr: Für die <strong>Abflussreinigung in Kronberg</strong> reinigen wir Ablaufleitungen im ganzen Haushalt, prüfen bei Bedarf per Kamera und beheben die Ursache – nicht nur das Symptom. So verhindern wir, dass aus einer beginnenden Verstopfung ein Rückstau wird.",
       },
     ],
   },
 
-  extendedServices: {
-    heading: "Warum zu uns? Ihr Vorteil mit Kanal Fuchs",
+  methods: {
+    heading: "Keine Chemie-Keulen – warum ein Fachbetrieb die bessere Wahl ist",
+    intro:
+      "Viele greifen bei einer <strong>Rohrverstopfung in Kronberg</strong> zuerst zum chemischen Rohrreiniger. Wenn das Rohr komplett dicht ist, steht die ätzende Chemie im Becken: Das greift Ihre Rohre an, erzeugt Hitze und gefährdet Mensch und Material. Wir arbeiten stattdessen mechanisch und physikalisch:",
+    items: [
+      { title: "Mechanische Spiraltechnik", text: "für punktuelle Verstopfungen in Abfluss- und Fallleitungen" },
+      { title: "Hochdruckspülung", text: "für flächige Fett-, Seifen- und Kalkablagerungen" },
+      { title: "Kamerakontrolle auf Wunsch", text: "wir prüfen, ob die Leitung wieder frei ist" },
+    ],
+    outro:
+      "Das schützt Ihre Rohre und die Umwelt – und ist wirksamer als jede Chemikalie aus dem Baumarkt.",
+  },
+
+  outdoor: {
+    heading: "Mehr als Rohrreinigung – auch im Außenbereich",
     subtext:
-      "Schnell, rohrschonend und transparent – so arbeiten wir in Kronberg und dem gesamten Hochtaunuskreis.",
+      "Nicht jedes Problem liegt im Haus. Für den Grundstücks- und Kanalbereich in Kronberg bieten wir folgende Leistungen – Details auf der jeweiligen Seite:",
+    items: [
+      { title: "Kanalreinigung im Hochtaunus", text: "Haupt- und Grundleitungen, Hochdruckspülung, Rückstauschutz", href: "/kanalreinigung-koenigstein/" },
+      { title: "Wurzelfräsen", text: "Beseitigung von Wurzeleinwuchs in Muffenverbindungen, mit Kameraprüfung", href: "/wurzelfraesen-kanal/" },
+      { title: "TV-Kanalinspektion", text: "Zustand der Leitung sichtbar machen, Risse und Versatz dokumentiert", href: "/tv-kanalinspektion/" },
+      { title: "Dichtheitsprüfung", text: "fachgerechte Prüfung mit dokumentiertem Protokoll", href: "/dichtheitspruefung/" },
+    ],
+  },
+
+  whyUsCards: {
+    heading: "Warum Kanal Fuchs für Kronberg?",
+    subtext:
+      "Schnell, rohrschonend und transparent – so arbeiten wir in Kronberg und im gesamten Hochtaunuskreis.",
     cards: [
       {
         icon: "⚡",
         title: "Schnell vor Ort in Kronberg",
-        text: "Keine langen Wartezeiten. Wir kennen die Region und sind fix bei Ihnen. Bei akuten Verstopfungen sind wir in der Regel innerhalb von 30 bis 60 Minuten vor Ort.",
+        text: "Wir kennen die Region und sind im Hochtaunuskreis unterwegs. Bei akuten Verstopfungen kommen wir so schnell wie möglich – in der Regel noch am selben Tag. Rufen Sie an, wir nennen Ihnen gleich am Telefon einen realistischen Zeitrahmen.",
       },
       {
         icon: "🛡️",
@@ -93,19 +110,14 @@ export const kronberg = {
         text: "Wir klären den Aufwand direkt vor Ort mit Ihnen ab, bevor wir anfangen. Keine versteckten Klauseln, keine Überraschungen auf der Rechnung.",
       },
       {
-        icon: "⚠️",
-        title: "Wichtig: Keine Chemie-Keulen!",
-        text: "Wenn das Rohr komplett dicht ist, steht die ätzende Chemie im Becken. Das greift Ihre Rohre an, erzeugt extreme Hitze und gefährdet unsere Mitarbeiter. Rufen Sie uns lieber direkt – wir lösen das Problem materialschonend.",
-      },
-      {
-        icon: "⭐",
-        title: "Top-Bewertungen",
-        text: "Unsere Kunden im Hochtaunuskreis vertrauen uns seit Jahren. Top-Bewertungen von Haushalten und Betrieben – weil wir zuverlässig liefern, was wir versprechen.",
-      },
-      {
         icon: "🎓",
         title: "Hochtaunus-Experten",
         text: "Wir kennen die Eigenheiten der Leitungsnetze im Hochtaunuskreis: alte Steinzeugrohre in Villengebieten, Wurzelprobleme durch den dichten Baumbestand, Kalkablagerungen durch hartes Taunuswasser.",
+      },
+      {
+        icon: "🏢",
+        title: "Für Privat & Gewerbe",
+        text: "Ob Privathaushalt, Mehrfamilienhaus oder Gewerbebetrieb – wir sind zuverlässig und diskret. Ausfälle kann sich keiner leisten, deshalb arbeiten wir schnell und sauber.",
       },
     ],
   },
@@ -113,19 +125,19 @@ export const kronberg = {
   ortsteile: {
     heading: "Für alle Ortsteile in Kronberg – wir sind für Sie da",
     subtext:
-      "Ob Kronberg Kernstadt, Schönberg oder Oberhöchstadt – wir sind überall schnell zur Stelle.",
+      "Ob Kronberg Kernstadt, Schönberg oder Oberhöchstadt – wir sind im gesamten Stadtgebiet zur Stelle, wenn ein Abfluss verstopft ist.",
     items: [
       {
         name: "Kronberg Kernstadt",
-        text: "Im historischen Stadtzentrum mit seinen vielen Altbauten und Villen sind alte Leitungen besonders häufig. Wir kennen diese Eigenheiten und haben die passende Technik.",
+        text: "Im historischen Stadtzentrum mit seinen vielen Altbauten und Villen sind alte Leitungen besonders häufig – anfällig für Kalk und Ablagerungen. Wir kennen diese Eigenheiten und haben die passende Technik.",
       },
       {
         name: "Schönberg",
-        text: "Ruhige Wohnlage mit gewachsenem Bestand. Wir sind auch hier schnell vor Ort und lösen Verstopfungen und Kanalprobleme zuverlässig.",
+        text: "Ruhige Wohnlage mit gewachsenem Bestand. Wir sind auch hier schnell vor Ort und lösen verstopfte Abflüsse zuverlässig.",
       },
       {
         name: "Oberhöchstadt",
-        text: "Für Haushalte und Betriebe in Oberhöchstadt bieten wir den gleichen schnellen Service wie in der Kernstadt – ohne Aufpreis für die Anfahrt.",
+        text: "Für Haushalte und Betriebe in Oberhöchstadt bieten wir denselben schnellen Service wie in der Kernstadt – ohne Aufpreis für die Anfahrt.",
       },
       {
         name: "Umgebung Hochtaunuskreis",
@@ -140,22 +152,22 @@ export const kronberg = {
       {
         icon: "⭐",
         title: "Top-Bewertungen",
-        text: "Unsere Kunden im Hochtaunuskreis vertrauen uns. Top-Bewertungen von Haushalten und Gewerbebetrieben – weil wir halten, was wir versprechen.",
+        text: "Kunden im Hochtaunuskreis vertrauen uns, Haushalte wie Gewerbebetriebe, weil wir halten, was wir versprechen.",
       },
       {
         icon: "💶",
         title: "Faire Preise",
-        text: "Wir erklären Ihnen vor Ort, was wir gefunden haben, was wir tun und was es kostet – bevor wir anfangen. Keine Überraschungen auf der Rechnung.",
+        text: "Wir erklären vor Ort, was wir gefunden haben, was wir tun und was es kostet – bevor wir anfangen.",
       },
       {
         icon: "🎓",
         title: "Hochtaunus-Experten",
-        text: "Wir kennen die Besonderheiten der Region: alte Villen, dichter Baumbestand, hartes Taunuswasser. Seit Jahren arbeiten wir im Hochtaunuskreis und wissen, was hier funktioniert.",
+        text: "Alte Villen, dichter Baumbestand, hartes Taunuswasser: Wir wissen, was hier funktioniert.",
       },
       {
         icon: "⏱️",
         title: "Immer erreichbar",
-        text: "Ob Werktag, Wochenende oder Feiertag – unser Telefon ist immer besetzt. Bei Notfällen fahren wir sofort los.",
+        text: "Ob Werktag, Wochenende oder Feiertag, unser Telefon ist immer besetzt. Bei Notfällen fahren wir sofort los.",
       },
     ],
   },
@@ -167,27 +179,27 @@ export const kronberg = {
       {
         question: "Was kostet eine Rohrreinigung in Kronberg?",
         answer:
-          "Die Kosten hängen von der Art der Verstopfung und dem Arbeitsaufwand ab. Wir setzen auf Preistransparenz: Vor Beginn der Arbeiten analysieren wir das Problem und nennen Ihnen einen fairen Preis. So gibt es keine bösen Überraschungen auf der Rechnung.",
+          "Das hängt vom Aufwand und der Art der Verstopfung ab. Wir nennen Ihnen vor Ort einen klaren Preis, bevor wir anfangen – ohne versteckte Kosten.",
       },
       {
         question: "Wie schnell ist der Notdienst in Kronberg vor Ort?",
         answer:
-          "Da wir im Hochtaunuskreis fest verwurzelt sind, garantieren wir kurze Anfahrtswege. In Kronberg sind wir bei einem akuten Notfall meist innerhalb von <strong>30 bis 60 Minuten</strong> bei Ihnen. Unser 24/7 Notruf ist an 365 Tagen im Jahr besetzt.",
+          "Wir sind im Hochtaunuskreis unterwegs und kommen bei einem Notfall so schnell wie möglich – in der Regel noch am selben Tag. Am Telefon nennen wir Ihnen einen realistischen Zeitrahmen.",
       },
       {
         question: "Darf ich Rohrreiniger aus dem Baumarkt verwenden?",
         answer:
-          "Wir raten dringend davon ab. Wenn das Rohr komplett blockiert ist, steht die ätzende Chemikalie im Becken, greift Ihre Rohre an und erzeugt extreme Hitze. Zudem gefährdet sie unsere Mitarbeiter bei der anschließenden Arbeit. Rufen Sie uns lieber direkt – wir lösen das Problem materialschonend.",
+          "Davon raten wir ab. Chemische Reiniger lösen das Problem oft nur kurzfristig, greifen Rohre und Dichtungen an und belasten die Umwelt. Eine mechanische Abflussreinigung ist gründlicher und nachhaltiger.",
       },
       {
         question: "Wer übernimmt die Kosten – Mieter oder Vermieter?",
         answer:
-          "Grundsätzlich ist der Vermieter für die Instandhaltung der Rohre verantwortlich. Liegt eine unsachgemäße Nutzung vor (z. B. Feuchttücher oder Essensreste im Abfluss), kann der Vermieter die Kosten auf den Mieter übertragen. Wir dokumentieren unsere Arbeit präzise.",
+          "Das hängt vom Einzelfall und Mietvertrag ab. Wir sind für Eigentümer wie Mieter im Einsatz und stellen die Rechnung entsprechend aus.",
       },
       {
         question: "Bieten Sie auch eine TV-Kanalinspektion in Kronberg an?",
         answer:
-          "Ja – besonders bei älteren Gebäuden in Kronberg ist das sinnvoll. Mit unserer modernen Kamera finden wir Risse, Wurzeleinwuchs oder Muffenversatz, ohne Wände aufzustemmen oder zu graben.",
+          "Ja. Mit der TV-Kamera prüfen wir den Zustand Ihrer Leitung und lokalisieren Risse, Wurzeleinwuchs oder Versatz – ohne aufzugraben, mit dokumentiertem Befund. Mehr dazu unter <a href=\"/tv-kanalinspektion/\" style=\"color: #E85D1C; font-weight: 600;\">TV-Kanalinspektion</a>.",
       },
     ],
   },
@@ -197,7 +209,7 @@ export const kronberg = {
     text: "Rufen Sie uns an:",
     phone: "060038276464",
     phoneDisplay: "06003 / 8276464",
-    contactLink: "oder nutzen Sie unser Kontaktformular",
+    contactLink: "oder nutzen Sie unser Kontaktformular – Notdienst 24/7",
   },
 
   contact: {
