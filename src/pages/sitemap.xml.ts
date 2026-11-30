@@ -30,6 +30,8 @@ const staticPages = [
   { path: '/kanalreinigung-bad-homburg/',     priority: '0.9', changefreq: 'monthly' },
   { path: '/kanalreinigung-friedrichsdorf/',  priority: '0.9', changefreq: 'monthly' },
   { path: '/kanalreinigung-koenigstein/',     priority: '0.9', changefreq: 'monthly' },
+  { path: '/kanalreinigung-kronberg/',        priority: '0.9', changefreq: 'monthly' },
+  { path: '/kanalreinigung-neu-anspach/',     priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-friedberg/',        priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-friedrichsdorf/',   priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-karben/',           priority: '0.9', changefreq: 'monthly' },

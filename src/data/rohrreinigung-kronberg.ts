@@ -23,7 +23,7 @@ export const kronberg = {
     kanalHint: {
       title: "Problem im Außen- oder Grundstücksbereich?",
       text: "Verstopfter Außenkanal, Wurzeleinwuchs oder Rückstau im Keller? Das übernimmt unsere",
-      link: { href: "/kanalreinigung-koenigstein/", label: "Kanalreinigung im Hochtaunus →" },
+      link: { href: "/kanalreinigung-kronberg/", label: "Kanalreinigung Kronberg →" },
     },
     image: {
       src: "/reinigung/rohrreinigung-vorher-nachher.webp",
@@ -82,7 +82,7 @@ export const kronberg = {
     subtext:
       "Nicht jedes Problem liegt im Haus. Für den Grundstücks- und Kanalbereich in Kronberg bieten wir folgende Leistungen – Details auf der jeweiligen Seite:",
     items: [
-      { title: "Kanalreinigung im Hochtaunus", text: "Haupt- und Grundleitungen, Hochdruckspülung, Rückstauschutz", href: "/kanalreinigung-koenigstein/" },
+      { title: "Kanalreinigung Kronberg", text: "Haupt- und Grundleitungen, Hochdruckspülung, Rückstauschutz", href: "/kanalreinigung-kronberg/" },
       { title: "Wurzelfräsen", text: "Beseitigung von Wurzeleinwuchs in Muffenverbindungen, mit Kameraprüfung", href: "/wurzelfraesen-kanal/" },
       { title: "TV-Kanalinspektion", text: "Zustand der Leitung sichtbar machen, Risse und Versatz dokumentiert", href: "/tv-kanalinspektion/" },
       { title: "Dichtheitsprüfung", text: "fachgerechte Prüfung mit dokumentiertem Protokoll", href: "/dichtheitspruefung/" },

@@ -1,19 +1,20 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { neuAnspach as d } from '../data/rohrreinigung-neu-anspach';
 ---
 
 <Layout
-  title="Rohrreinigung Neu-Anspach – 24/7 Notdienst | Kanal Fuchs"
-  description="Rohrreinigung Neu-Anspach im Taunus: Verstopfungen, Wurzeleinwuchs & Kanalschäden – kurze Anfahrt aus Rosbach, 24/7 Notdienst. Tel: 06003/8276464"
-  canonical="https://kanal-fuchs.de/rohrreinigung-neu-anspach/"
+  title={d.meta.title}
+  description={d.meta.description}
+  canonical={d.meta.canonical}
 >
 
     <!-- Hero Banner -->
     <section style="background: linear-gradient(135deg, #1B3A52 0%, #2a5478 100%); padding: 80px 0 60px; text-align: center;">
         <div class="container">
-            <h1 style="color: #fff; font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">Rohrreinigung Neu-Anspach</h1>
-            <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px;">Rohrreinigung & Kanalreinigung in Neu-Anspach – 24/7 Notdienst, kurze Anfahrt</p>
-            <a href="tel:060038276464" style="display: inline-block; background: #E85D1C; color: #fff; padding: 16px 36px; border-radius: 4px; font-weight: 700; font-size: 1.1rem; text-decoration: none;">Jetzt anrufen: 06003/8276464</a>
+            <h1 style="color: #fff; font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">{d.hero.heading}</h1>
+            <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px;">{d.hero.subtext}</p>
+            <a href={`tel:${d.hero.phone}`} style="display: inline-block; background: #E85D1C; color: #fff; padding: 16px 36px; border-radius: 4px; font-weight: 700; font-size: 1.1rem; text-decoration: none;">Jetzt anrufen: {d.hero.phoneDisplay}</a>
         </div>
     </section>
 
@@ -22,13 +23,15 @@ import Layout from '../layouts/Layout.astro';
         <div class="container">
             <div class="intro-content">
                 <div class="intro-text">
-                    <h2>Rohrreinigung Neu-Anspach – zuverlässig im Taunus</h2>
-                    <p>Neu-Anspach liegt am Rand des Taunus – mit einer Mischung aus älteren Ortskernen und neueren Wohnsiedlungen. Während in den Neubaugebieten moderne Kunststoffleitungen überwiegen, stoßen wir in den gewachsenen Ortsteilen wie Anspach und Rod an der Weil regelmäßig auf ältere Steinzeug- und Betonrohre mit klassischen Schäden: Versatz, undichte Muffen, Wurzeleinwuchs durch den Taunus-Bewuchs.</p>
-                    <p>Von <strong>Rosbach</strong> aus erreichen wir Neu-Anspach in kurzer Zeit – direkt, ohne Umwege. Wir bringen die passende Technik mit und lösen das Problem beim ersten Einsatz.</p>
-                    <p>Rund um die Uhr erreichbar, auch an Sonn- und Feiertagen.</p>
+                    <h2>{d.intro.heading}</h2>
+                    {d.intro.paragraphs.map(p => <p set:html={p} />)}
+                    <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 18px 22px; border-radius: 4px; margin-top: 20px;">
+                        <p style="font-weight: 700; color: #1B3A52; margin: 0 0 6px;">{d.intro.kanalHint.title}</p>
+                        <p style="color: #555; margin: 0; font-size: 0.95rem;">{d.intro.kanalHint.text} <a href={d.intro.kanalHint.link.href} style="color: #E85D1C; font-weight: 600;">{d.intro.kanalHint.link.label}</a></p>
+                    </div>
                 </div>
                 <div class="intro-image">
-                    <img src="/reinigung/rohrreinigung-vorher-nachher.webp" alt="Rohrreinigung Neu-Anspach – Kanal Fuchs">
+                    <img src={d.intro.image.src} alt={d.intro.image.alt}>
                 </div>
             </div>
         </div>
@@ -38,7 +41,7 @@ import Layout from '../layouts/Layout.astro';
     <section class="black-banner">
         <div class="container">
             <div class="banner-content">
-                <h2>24/7 NOTDIENST NEU-ANSPACH – BEI VERSTOPFUNG SOFORT ANRUFEN</h2>
+                <h2>{d.blackBanner}</h2>
             </div>
         </div>
     </section>
@@ -46,41 +49,67 @@ import Layout from '../layouts/Layout.astro';
     <!-- Services -->
     <section class="cards-section">
         <div class="container">
-            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 50px;">Unsere Leistungen in Neu-Anspach</h2>
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 50px;">{d.services.heading}</h2>
             <div class="cards-grid">
-                <div class="card">
-                    <div class="icon">💧</div>
-                    <h3>Rohrreinigung Neu-Anspach</h3>
-                    <p>Verstopfter Abfluss, blockiertes WC oder Rückstau – wir beseitigen Verstopfungen schnell und nachhaltig. Hochdruckspülung oder mechanische Spirale, je nach Befund.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🔧</div>
-                    <h3>Kanalreinigung</h3>
-                    <p>Außenleitungen und Grundstückskanäle reinigen wir gründlich – auch nach Jahren ohne Wartung. Hochdrucktechnik bringt die volle Durchflusskapazität zurück.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🌿</div>
-                    <h3>Wurzelfräsen</h3>
-                    <p>Der Taunus-Bewuchs macht Wurzeleinwuchs in Neu-Anspach zu einem häufigen Problem. Wir fräsen Einwuchs vollständig heraus – ohne zu graben.</p>
-                    <a href="/wurzelfraesen-kanal" style="display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;">Mehr über Wurzelfräsen →</a>
-                </div>
-                <div class="card">
-                    <div class="icon">📹</div>
-                    <h3>Kamerainspektion</h3>
-                    <p>Bevor wir sanieren oder bei wiederkehrenden Problemen: Kamerabefahrung mit Protokoll – live und dokumentiert.</p>
-                    <a href="/tv-kanalinspektion" style="display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;">Mehr über Kamerainspektion →</a>
-                </div>
-                <div class="card">
-                    <div class="icon">🛠️</div>
-                    <h3>Kanalsanierung</h3>
-                    <p>Grabungsloses Inliner-Verfahren für beschädigte Leitungen – Garten und Pflaster bleiben unberührt. Die sanierte Leitung hält Jahrzehnte.</p>
-                    <a href="/kanalsanierung-frankfurt" style="display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;">Mehr über Kanalsanierung →</a>
-                </div>
-                <div class="card">
-                    <div class="icon">🚨</div>
-                    <h3>24h Notdienst</h3>
-                    <p>Wassereinbruch oder Totalverstopfung? Unser Notdienst ist immer erreichbar – auch mitten in der Nacht und an Feiertagen.</p>
-                </div>
+                {d.services.cards.map(card => (
+                    <div class="card">
+                        <div class="icon">{card.icon}</div>
+                        <h3>{card.title}</h3>
+                        <p set:html={card.text} />
+                        {card.link && (
+                            <a href={card.link.href} style="display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;">{card.link.label}</a>
+                        )}
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Methoden -->
+    <section style="background: #1B3A52; padding: 60px 0;">
+        <div class="container">
+            <div style="max-width: 760px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                <h2 style="color: #fff; font-size: 2rem; margin-bottom: 20px; text-align: center;">{d.methods.heading}</h2>
+                <p style="line-height: 1.8; margin: 0 0 20px;" set:html={d.methods.intro} />
+                <ul style="list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 12px;">
+                    {d.methods.items.map(item => (
+                        <li style="background: rgba(255,255,255,0.08); border-left: 4px solid #E85D1C; padding: 14px 18px; border-radius: 4px;"><strong style="color: #fff;">{item.title}</strong> – {item.text}</li>
+                    ))}
+                </ul>
+                <p style="line-height: 1.8; margin: 0;">{d.methods.outro}</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Außenbereich -->
+    <section style="background: #f4f8fb; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">{d.outdoor.heading}</h2>
+            <p style="text-align: center; max-width: 720px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">{d.outdoor.subtext}</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
+                {d.outdoor.items.map(item => (
+                    <a href={item.href} style="display: block; background: #fff; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px; text-decoration: none;">
+                        <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">{item.title} <span style="color: #E85D1C;">→</span></h3>
+                        <p style="color: #555; font-size: 0.95rem; margin: 0;">{item.text}</p>
+                    </a>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Warum Kanal Fuchs -->
+    <section style="background: #fff; padding: 70px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">{d.whyUs.heading}</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 50px; color: #555; font-size: 1.05rem;">{d.whyUs.subtext}</p>
+            <div class="cards-grid">
+                {d.whyUs.cards.map(card => (
+                    <div class="card">
+                        <div class="icon">{card.icon}</div>
+                        <h3>{card.title}</h3>
+                        <p set:html={card.text} />
+                    </div>
+                ))}
             </div>
         </div>
     </section>
@@ -88,87 +117,59 @@ import Layout from '../layouts/Layout.astro';
     <!-- Ortsteile -->
     <section style="background: #fff; padding: 60px 0;">
         <div class="container">
-            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 20px;">Alle Ortsteile in Neu-Anspach</h2>
-            <p style="text-align: center; max-width: 750px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">Wir sind in allen Ortsteilen von Neu-Anspach schnell vor Ort.</p>
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 20px;">{d.ortsteile.heading}</h2>
+            <p style="text-align: center; max-width: 750px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">{d.ortsteile.subtext}</p>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
-                <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">Anspach</h3>
-                    <p style="color: #555; font-size: 0.95rem; margin: 0;">Im Ortskern treffen wir oft auf ältere Leitungsnetze – wir kennen die typischen Schadensbilder und handeln gezielt.</p>
-                </div>
-                <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">Rod an der Weil</h3>
-                    <p style="color: #555; font-size: 0.95rem; margin: 0;">Gewachsener Dorfkern mit älterem Bestand – wir schauen nach, auch ohne akuten Notfall.</p>
-                </div>
-                <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">Wernborn</h3>
-                    <p style="color: #555; font-size: 0.95rem; margin: 0;">Auch Wernborn liegt in unserem Einsatzgebiet – zuverlässige Hilfe bei allen Kanal- und Rohrleitungsproblemen.</p>
-                </div>
-                <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">Alle weiteren Bereiche</h3>
-                    <p style="color: #555; font-size: 0.95rem; margin: 0;">Unsicher? Einfach anrufen – wir helfen in ganz Neu-Anspach und dem gesamten Hochtaunuskreis.</p>
-                </div>
+                {d.ortsteile.items.map(item => (
+                    <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
+                        <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">{item.name}</h3>
+                        <p style="color: #555; font-size: 0.95rem; margin: 0;">{item.text}</p>
+                    </div>
+                ))}
             </div>
         </div>
     </section>
 
-    <!-- Why Us -->
-    <section class="why-us-section">
+    <!-- FAQ -->
+    <section style="background: #f4f8fb; padding: 70px 0;">
         <div class="container">
-            <h2>Warum Kanal Fuchs für Neu-Anspach?</h2>
-            <div class="why-us-grid">
-                <div class="why-us-item">
-                    <div class="why-us-icon">📍</div>
-                    <h3>Kurze Anfahrt</h3>
-                    <p>Von Rosbach nach Neu-Anspach in kurzer Zeit – direkte Route, kein Umweg.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">💶</div>
-                    <h3>Klare Kosten</h3>
-                    <p>Wir erklären Ihnen vor dem ersten Handgriff, was wir in der Leitung vorgefunden haben – und was die Lösung kostet. Klare Ansage für Neu-Anspach: kein Kleingedrucktes, keine nachträglichen Positionen.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">🎓</div>
-                    <h3>Regional verwurzelt</h3>
-                    <p>Seit vielen Jahren in der Wetterau und im Taunus tätig – wir kennen die Region und ihre Leitungsinfrastruktur.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">⭐</div>
-                    <h3>Top-Bewertungen</h3>
-                    <p>Unsere Kunden in der Region vertrauen uns – belegt durch Top-Bewertungen auf Google.</p>
-                </div>
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 12px;">{d.faq.heading}</h2>
+            <p style="text-align: center; max-width: 650px; margin: 0 auto 48px; color: #555; font-size: 1.05rem;">{d.faq.subtext}</p>
+            <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+                {d.faq.items.map(item => (
+                    <details style="background: #fff; border-radius: 6px; border: 1px solid #e0e8f0; overflow: hidden;">
+                        <summary style="padding: 22px 28px; font-size: 1.1rem; font-weight: 700; color: #1B3A52; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+                            {item.question}
+                            <span style="font-size: 1.4rem; color: #E85D1C; flex-shrink: 0; line-height: 1;">+</span>
+                        </summary>
+                        <div style="padding: 0 28px 22px; color: #444; font-size: 1rem; line-height: 1.7; border-top: 1px solid #e0e8f0;">
+                            <p style="margin: 16px 0 0;" set:html={item.answer} />
+                        </div>
+                    </details>
+                ))}
             </div>
         </div>
     </section>
 
-    <script type="application/ld+json" is:inline>
-    {
+    <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "Service",
-      "name": "Rohrreinigung Neu-Anspach",
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "Kanal- und Rohrreinigung Fuchs",
-        "telephone": "+4960038276464",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Konrad-Adenauer-Str. 5a",
-          "addressLocality": "Rosbach vor der Höhe",
-          "postalCode": "61191",
-          "addressCountry": "DE"
+      "@type": "FAQPage",
+      "mainEntity": d.faq.items.map(item => ({
+        "@type": "Question",
+        "name": item.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.answer.replace(/<[^>]+>/g, '')
         }
-      },
-      "areaServed": { "@type": "City", "name": "Neu-Anspach" },
-      "serviceType": "Rohrreinigung",
-      "url": "https://kanal-fuchs.de/rohrreinigung-neu-anspach"
-    }
-    </script>
+      }))
+    })}></script>
 
     <!-- Orange Banner -->
     <section class="orange-banner">
         <div class="container">
             <div class="banner-text">
-                <h2>Rohrreinigung Neu-Anspach – Jetzt anfragen!</h2>
-                <p>Rufen Sie uns an: <a href="tel:060038276464" style="color: white; font-weight: 700;">06003 / 8276464</a> oder nutzen Sie unser Kontaktformular</p>
+                <h2>{d.orangeBanner.heading}</h2>
+                <p>{d.orangeBanner.text} <a href={`tel:${d.orangeBanner.phone}`} style="color: white; font-weight: 700;">{d.orangeBanner.phoneDisplay}</a> {d.orangeBanner.contactLink}</p>
             </div>
         </div>
     </section>
@@ -176,10 +177,10 @@ import Layout from '../layouts/Layout.astro';
     <!-- Contact Section -->
     <section class="contact-section" id="kontakt">
         <div class="container">
-            <h2>Rohrreinigung Neu-Anspach anfragen</h2>
+            <h2>{d.contact.heading}</h2>
             <div class="contact-wrapper" style="display: flex; justify-content: center;">
                 <div class="contact-form" style="width: 100%; max-width: 600px;">
-                    <form name="rohrreinigung-neu-anspach" data-netlify="true">
+                    <form name={d.contact.formName} method="POST" data-netlify="true">
                         <div class="form-group">
                             <label for="name">Name *</label>
                             <input type="text" id="name" name="name" required>
