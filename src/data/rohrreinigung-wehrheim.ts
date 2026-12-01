@@ -1,5 +1,4 @@
-// Kanalreinigung Wehrheim existiert noch nicht → vorübergehend auf die Nachbarseite Neu-Anspach verlinken.
-const kanalLink = { href: "/kanalreinigung-neu-anspach/", label: "Kanalreinigung im Hochtaunus →" };
+const kanalLink = { href: "/kanalreinigung-wehrheim/", label: "Kanalreinigung Wehrheim →" };
 
 export const wehrheim = {
   meta: {
@@ -86,7 +85,7 @@ export const wehrheim = {
     subtext:
       "Nicht jedes Problem liegt im Haus. Wehrheims tiefer Baumbestand – Linden, Birken und Obstbäume – macht Wurzeleinwuchs in Abwasserleitungen zum Dauerthema. Für den Grundstücks- und Kanalbereich in Wehrheim bieten wir folgende Leistungen – Details auf der jeweiligen Seite:",
     items: [
-      { title: "Kanalreinigung im Hochtaunus", text: "Grundstücksleitungen und Außenkanäle, Hochdrucktechnik auch bei starken Ablagerungen", href: kanalLink.href },
+      { title: "Kanalreinigung Wehrheim", text: "Grundstücksleitungen und Außenkanäle, Hochdrucktechnik auch bei starken Ablagerungen", href: kanalLink.href },
       { title: "Wurzelfräsen", text: "vollständige Beseitigung von Wurzeleinwuchs, grabungslos, mit Kameradokumentation vor und nach dem Eingriff", href: "/wurzelfraesen-kanal/" },
       { title: "Kamerainspektion", text: "Leitung live befahren, Risse, Versatz und Einwuchs dokumentiert", href: "/tv-kanalinspektion/" },
       { title: "Kanalsanierung", text: "grabungsloses Inliner-Verfahren, ideal für die großen Grundstücke in Wehrheim", href: "/kanalsanierung-frankfurt/" },
