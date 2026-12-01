@@ -231,6 +231,11 @@ body {
 .hero-trust-stars {
     color: #FFC107;
 }
+.hero-trust-title {
+    display: inline-block;
+    font-size: 1.35em;
+    margin-bottom: 6px;
+}
 @media (max-width: 768px) {
     .hero-trust {
         font-size: 1.3rem;
