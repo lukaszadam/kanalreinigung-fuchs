@@ -1,0 +1,354 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const linkStyle = "display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;";
+
+const services = [
+  {
+    icon: "🔧",
+    title: "Kanalreinigung",
+    text: "Jahrelange Ablagerungen in Außenleitungen und Grundstückskanälen mindern die Durchflusskapazität oft erheblich, ohne dass ein akuter Notfall entsteht. Mit professioneller Hochdruckspülung reinigen wir Haupt- und Anschlussleitungen, Hausanschlussleitungen sowie Abwasserkanäle – bei starker Verschlammung auch per Schlammabsaugung – und bringen die volle Durchflusskapazität zurück, bevor daraus Rückstau oder Rohrverstopfung werden. Auf Wunsch reinigen wir auch präventiv und dokumentieren den Zustand per Kamerabild.",
+  },
+  {
+    icon: "🕳️",
+    title: "Grundstücksentwässerung & Abwasserschächte",
+    text: "Die Grundstücksentwässerung umfasst alle Leitungen und Schächte zwischen Haus und öffentlicher Kanalisation – vom Grundstücksanschluss bis zum Revisionsschacht. Wir reinigen und spülen Entwässerungsleitungen, Grundleitungen und Hausanschlüsse ebenso wie Abwasserschächte, Kontrollschächte, Sinkkästen sowie Regenwasserkanäle und Bodeneinläufe; die Schachtreinigung gehört für uns selbstverständlich dazu. Gerade bei zu geringem Gefälle, Rohrversatz oder Fremdkörpern lagert sich hier schnell Schmutz ab – regelmäßige Reinigung beugt Verstopfung und Rückstau vor.",
+  },
+  {
+    icon: "🌿",
+    title: "Wurzelfräsen",
+    text: "Im Taunus ist Wurzeleinwuchs in Kanalleitungen ein klassisches Problem: Buchenwurzeln, Eichen und Heckenbepflanzung arbeiten sich über Jahre in Muffenverbindungen vor. Mit der rotierenden Fräse entfernen wir den Einwuchs vollständig, spülen die Leitung frei und prüfen anschließend per Kamera. Ohne Grabung, ohne Flurschaden, nachhaltig beseitigt.",
+    link: { href: "/wurzelfraesen-kanal/", label: "Mehr über Wurzelfräsen →" },
+  },
+  {
+    icon: "📹",
+    title: "Kamerainspektion / TV-Inspektion",
+    text: "Mit der TV-Kamerabefahrung machen wir bei der Kanaluntersuchung den Zustand Ihrer Leitungen sichtbar: live, dokumentiert, mit Befundbericht und Videobefund. So erkennen wir genau, ob Ablagerungen, Wurzeleinwuchs, Rohrversatz, Brüche oder falsches Gefälle für das Problem verantwortlich sind – ohne aufwendige Erdarbeiten. Ideal auch beim Kauf einer älteren Immobilie in Usingen.",
+    link: { href: "/tv-kanalinspektion/", label: "Mehr über TV-Inspektion →" },
+  },
+  {
+    icon: "🛠️",
+    title: "Kanalsanierung Usingen",
+    text: "Rissige oder versetzte Leitungen müssen nicht ausgegraben werden. Für die <strong>Kanalsanierung in Usingen</strong> nutzen wir das grabungslose Inliner- und Kurzliner-Verfahren und erneuern die Leitung von innen. Der Garten bleibt unberührt – die sanierte Leitung ist danach dicht und hält Jahrzehnte.",
+    link: { href: "/kanalsanierung-frankfurt/", label: "Mehr über Kanalsanierung →" },
+  },
+  {
+    icon: "🛡️",
+    title: "Rückstausicherung & Hebeanlagen",
+    text: "Bei Starkregen kann Abwasser aus der öffentlichen Kanalisation in Keller und Souterrain zurückdrücken. Eine Rückstausicherung schützt Ihr Gebäude zuverlässig. Wir prüfen Ihre Entwässerungssituation, bauen Rückstauklappen und Hebeanlagen fachgerecht ein und warten bestehende Anlagen.",
+    link: { href: "/rueckstauklappe-wartung/", label: "Mehr über Rückstauklappen →" },
+  },
+  {
+    icon: "✅",
+    title: "Dichtheitsprüfung Usingen",
+    text: "Viele Usinger Häuser wurden in den 60er und 70er Jahren gebaut – und die Leitungen seitdem oft nie geprüft. Undichte Abwasserleitungen bleiben lange unbemerkt, mit dem Risiko von Feuchtigkeit und Wasserschäden. Als Eigentümer sind Sie in Hessen verpflichtet, Ihre Abwasserleitungen funktionsfähig und dicht zu halten. Ob und wann konkret eine Dichtheitsprüfung fällig ist, richtet sich nach Ihrer kommunalen Entwässerungssatzung und besonderen Lagen wie Wasserschutzgebieten. Für die <strong>Dichtheitsprüfung in Usingen</strong> prüfen wir fachgerecht, protokollieren lückenlos und übergeben Ihnen ein aussagekräftiges Prüfprotokoll.",
+    link: { href: "/dichtheitspruefung/", label: "Mehr über Dichtheitsprüfung →" },
+  },
+  {
+    icon: "🚨",
+    title: "24h Notdienst",
+    text: "Ein Kanalschaden, Rückstau oder eine ernsthafte Verstopfung im Grundstücksbereich wartet nicht bis Montag. Unser Notdienst ist rund um die Uhr besetzt, 365 Tage im Jahr – für die Kernstadt und alle Usinger Ortsteile. Ein Anruf genügt.",
+  },
+];
+
+const dimensions = [
+  { dn: "DN 70 – DN 100", text: "Fall- und Anschlussleitungen" },
+  { dn: "DN 100 – DN 200", text: "Grund- und Sammelleitungen, Haupt- und Hausanschlussleitungen" },
+  { dn: "ab DN 200", text: "größere Kanalabschnitte und gewerbliche Entwässerungssysteme" },
+];
+
+const steps = [
+  { title: "Anruf & Ersteinschätzung", text: "Sie schildern das Problem, wir klären Dringlichkeit und Zeitrahmen." },
+  { title: "Anfahrt & Begutachtung", text: "Mit voll ausgestattetem Fahrzeug, Ursache bei Bedarf direkt per Kamera lokalisiert." },
+  { title: "Transparente Absprache", text: "Befund, Maßnahme und Preis erklären wir vor Beginn. Keine Überraschungen." },
+  { title: "Fachgerechte Beseitigung", text: "Reinigen, fräsen oder sanieren mit dem passenden Verfahren." },
+  { title: "Kontrolle & saubere Übergabe", text: "Auf Wunsch Kamerakontrolle und Dokumentation, Arbeitsbereich sauber." },
+];
+
+const clients = [
+  { title: "Privathaushalte", text: "Eigentümer und Mieter bei Verstopfung, Rückstau oder Kanalreinigung rund ums Haus" },
+  { title: "Hausverwaltungen & Wohnanlagen", text: "planbare Reinigung und Dichtheitsprüfung mehrerer Objekte" },
+  { title: "Gewerbe & Industrie", text: "Entwässerung, Abscheider und störungsanfällige Abwasserleitungen" },
+  { title: "Immobilienkäufer", text: "Zustandsprüfung der Kanalleitungen per TV-Inspektion vor dem Kauf" },
+];
+
+const ortsteile = [
+  { name: "Usingen Kernstadt", text: "In der Innenstadt treffen wir auf einen Mix aus Altbau und Nachkriegsbestand. Ältere Steinzeug-Kanalrohre mit typischen Altersschäden und Ablagerungen sind hier keine Seltenheit." },
+  { name: "Eschbach", text: "Gewachsener Dorfkern mit langen Grundstücksleitungen – wir reinigen, prüfen und sanieren bei Bedarf grabungslos, gerne auch präventiv." },
+  { name: "Merzhausen", text: "Ruhiger Ortsteil mit älterem Bestand – Wurzeleinwuchs durch den umliegenden Bewuchs ist hier ein bekanntes Thema." },
+  { name: "Kransberg", text: "Auch in Kransberg sind wir zuverlässig im Einsatz – bei Kanalreinigung, Wurzelfräsen und Inspektion." },
+  { name: "Michelbach, Wernborn & Wilhelmsdorf", text: "Auch die übrigen Ortsteile rund um Usingen liegen fest in unserem Einsatzgebiet. Im Zweifel einfach anrufen – wir kommen." },
+];
+
+const whyUs = [
+  { icon: "🌲", title: "Taunus-Erfahrung", text: "Wir kennen die typischen Leitungsprobleme der Region: feuchte Böden, starker Bewuchs, ältere Leitungsinfrastruktur. Das bedeutet kürzere Diagnosezeit und passende Technik." },
+  { icon: "💶", title: "Preis vorher, nicht nachher", text: "Befund und Kosten erklären wir vor Beginn. Keine Überraschungen auf der Rechnung." },
+  { icon: "🌿", title: "Schonende Verfahren", text: "Grabungslose Sanierung schont Garten, Pflaster und Umwelt." },
+  { icon: "⏱️", title: "24/7 erreichbar", text: "Notfalltelefon rund um die Uhr, auch nachts, am Wochenende und an Feiertagen." },
+];
+
+const faq = [
+  {
+    question: "Was kostet eine Kanalreinigung in Usingen?",
+    answer: "Das hängt vom Aufwand ab – etwa von Länge und Zustand der Leitung. Wir nennen Ihnen vor Ort einen klaren Preis, bevor wir anfangen.",
+  },
+  {
+    question: "Wir haben regelmäßig Wurzeln in der Leitung – was tun?",
+    answer: "Im Taunus ist Wurzeleinwuchs durch Buchen, Eichen und Hecken ein klassisches Problem. Wir fräsen die Wurzeln vollständig heraus und prüfen die Leitung per Kamera. Bei wiederkehrendem Befall empfehlen wir eine grabungslose Sanierung der Stelle.",
+  },
+  {
+    question: "Muss für die Sanierung mein Garten aufgegraben werden?",
+    answer: "In den meisten Fällen nicht. Mit dem Inliner- und Kurzliner-Verfahren sanieren wir die Leitung von innen – der Garten bleibt unberührt.",
+  },
+  {
+    question: "Wann brauche ich eine Dichtheitsprüfung in Usingen?",
+    answer: "In Hessen müssen Abwasserleitungen dicht und funktionsfähig sein. Eine feste, landesweite Prüfpflicht für alle privaten Hausanschlüsse besteht derzeit nicht – maßgeblich sind die Entwässerungssatzung Ihrer Kommune und besondere Lagen wie Wasserschutzgebiete. Fragen Sie im Zweifel bei Ihrer Gemeinde nach; wir führen die Prüfung fachgerecht durch und übergeben das Prüfprotokoll.",
+  },
+  {
+    question: "Kommen Sie auch nachts und am Wochenende?",
+    answer: "Ja. Kein Anrufbeantworter, keine Weiterleitung – direkt ein Fachmann. Auch nachts und an Feiertagen.",
+  },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Kanalreinigung Usingen",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Kanal- und Rohrreinigung Fuchs",
+    "telephone": "+4960038276464",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Konrad-Adenauer-Str. 5a",
+      "addressLocality": "Rosbach vor der Höhe",
+      "postalCode": "61191",
+      "addressCountry": "DE",
+    },
+  },
+  "areaServed": { "@type": "City", "name": "Usingen" },
+  "serviceType": "Kanalreinigung",
+  "url": "https://kanal-fuchs.de/kanalreinigung-usingen/",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faq.map(item => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer.replace(/<[^>]+>/g, '') },
+  })),
+};
+---
+
+<Layout
+  title="Kanalreinigung Usingen – 24/7 Notdienst | Kanal Fuchs"
+  description="Kanalreinigung Usingen: Grundleitung, Hausanschluss, Schächte, Wurzelfräsen, TV-Inspektion, Kanalsanierung & Dichtheitsprüfung in Kernstadt, Eschbach, Merzhausen, Kransberg & allen Ortsteilen. 24/7 Notdienst. Tel: 06003/8276464"
+  canonical="https://kanal-fuchs.de/kanalreinigung-usingen/"
+>
+
+    <!-- Hero Banner -->
+    <section style="background: linear-gradient(135deg, #1B3A52 0%, #2a5478 100%); padding: 80px 0 60px; text-align: center;">
+        <div class="container">
+            <h1 style="color: #fff; font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">Kanalreinigung Usingen – 24/7 Notdienst mitten im Taunus</h1>
+            <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px;">Grundleitungen, Hausanschlüsse, Schächte und Regenwasserkanäle – gereinigt, gefräst, geprüft und dokumentiert.</p>
+            <a href="tel:060038276464" style="display: inline-block; background: #E85D1C; color: #fff; padding: 16px 36px; border-radius: 4px; font-weight: 700; font-size: 1.1rem; text-decoration: none;">Jetzt anrufen: 06003/8276464</a>
+        </div>
+    </section>
+
+    <!-- Intro -->
+    <section style="background: #fff; padding: 60px 0;">
+        <div class="container">
+            <div style="max-width: 820px; margin: 0 auto;">
+                <h2 style="font-size: 2rem; color: #1B3A52; margin-bottom: 20px;">Kanalreinigung Usingen – gründlich, nachhaltig & dokumentiert</h2>
+                <p style="color: #444; line-height: 1.8;">Usingen liegt eingebettet in die Taunuslandschaft – und genau das prägt die Herausforderungen im Leitungsnetz: starke Baumwurzeln, feuchte Böden und ein Leitungsbestand, der in vielen Wohngebieten noch aus den 1960er und 70er Jahren stammt. Wurzeleinwuchs, undichte Muffenverbindungen und schleichende Ablagerungen in den Kanalleitungen sind hier keine Ausnahmen.</p>
+                <p style="color: #444; line-height: 1.8;">Wir reinigen, spülen, fräsen und prüfen Kanäle, Grundleitungen und das private Kanalnetz mit moderner Technik – Hochdruckspülung, Wurzelfräse und TV-Inspektion. Wir sind regelmäßig in Usingen und den umliegenden Ortschaften im Einsatz und rund um die Uhr erreichbar.</p>
+                <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 18px 22px; border-radius: 4px; margin-top: 24px;">
+                    <p style="font-weight: 700; color: #1B3A52; margin: 0 0 6px;">Verstopfung im Haus – Waschbecken, WC oder Küche?</p>
+                    <p style="color: #555; margin: 0; font-size: 0.95rem;">Dafür haben wir eine eigene Seite: <a href="/rohrreinigung-usingen/" style="color: #E85D1C; font-weight: 600;">Rohrreinigung Usingen →</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Black Banner -->
+    <section class="black-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>24/7 KANAL-NOTDIENST USINGEN – 06003 / 8276464</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="cards-section">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 50px;">Unsere Leistungen in Usingen</h2>
+            <div class="cards-grid">
+                {services.map(card => (
+                    <div class="card">
+                        <div class="icon">{card.icon}</div>
+                        <h3>{card.title}</h3>
+                        <p set:html={card.text} />
+                        {card.link && <a href={card.link.href} style={linkStyle}>{card.link.label}</a>}
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Leitungen & Rohrgrößen -->
+    <section style="background: #1B3A52; padding: 60px 0;">
+        <div class="container">
+            <div style="max-width: 760px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                <h2 style="color: #fff; font-size: 2rem; margin-bottom: 20px; text-align: center;">Für welche Leitungen und Rohrgrößen wir arbeiten</h2>
+                <p style="line-height: 1.8; margin: 0 0 20px;">Ob Anschlussleitung oder große Grundleitung im Außenbereich – wir sind für alle gängigen Kanaldimensionen ausgerüstet:</p>
+                <ul style="list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 12px;">
+                    {dimensions.map(item => (
+                        <li style="background: rgba(255,255,255,0.08); border-left: 4px solid #E85D1C; padding: 14px 18px; border-radius: 4px;"><strong style="color: #fff;">{item.dn}:</strong> {item.text}</li>
+                    ))}
+                </ul>
+                <p style="line-height: 1.8; margin: 0;">Je nach Situation setzen wir das passende Verfahren ein: <strong style="color: #fff;">Hochdruckspülung (bis zu mehreren hundert bar)</strong> für flächige Ablagerungen und Fettschichten, <strong style="color: #fff;">Fräs- und Wurzelschneidtechnik</strong> bei Wurzeleinwuchs sowie <strong style="color: #fff;">TV-Inspektion</strong> zur exakten Diagnose.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section style="background: #fff; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2rem; color: #1B3A52; margin-bottom: 40px;">So läuft Ihr Einsatz in Usingen ab</h2>
+            <div style="max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+                {steps.map((step, i) => (
+                    <div style="display: flex; gap: 20px; align-items: flex-start;">
+                        <div style="background: #E85D1C; color: #fff; font-weight: 700; font-size: 1.1rem; min-width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">{i + 1}</div>
+                        <div>
+                            <p style="font-weight: 700; color: #1B3A52; margin-bottom: 4px;">{step.title}</p>
+                            <p style="color: #555; margin: 0;">{step.text}</p>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Für wen wir arbeiten -->
+    <section style="background: #f4f8fb; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">Für wen wir arbeiten</h2>
+            <p style="text-align: center; max-width: 780px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">Ob verstopfte Grundleitung im Privathaushalt, wiederkehrender Rückstau im Mehrfamilienhaus oder regelmäßige Wartung der Entwässerung im Gewerbebetrieb – wir sind in Usingen und im gesamten Hochtaunuskreis für unterschiedlichste Auftraggeber im Einsatz:</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
+                {clients.map(item => (
+                    <div style="background: #fff; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
+                        <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">{item.title}</h3>
+                        <p style="color: #555; font-size: 0.95rem; margin: 0;">{item.text}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Bewertung -->
+    <section style="background: #fff; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 40px;">Das sagen unsere Kunden</h2>
+            <div style="max-width: 750px; margin: 0 auto; background: #f4f8fb; border-radius: 8px; padding: 32px 36px; text-align: center;">
+                <div style="color: #ffc107; font-size: 1.3rem; margin-bottom: 14px;">★★★★★</div>
+                <p style="font-style: italic; color: #444; line-height: 1.8; margin-bottom: 16px;">„Von Anfang bis Ende eine sehr positive Erfahrung. Die Kommunikation war freundlich und unkompliziert, der Termin wurde zuverlässig eingehalten und vor Ort wurde sehr sorgfältig gearbeitet. Das Problem konnte schnell behoben werden und alles wurde sauber hinterlassen. Absolut empfehlenswerter Service."</p>
+                <p style="font-weight: 700; color: #E85D1C; font-size: 0.95rem;">— S. S., Kundin aus dem Hochtaunuskreis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stadtteile -->
+    <section style="background: #f4f8fb; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 20px;">Für ganz Usingen und die umliegenden Ortsteile</h2>
+            <p style="text-align: center; max-width: 750px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">Von der Kernstadt bis in die Walddörfer – wir sind im gesamten Stadtgebiet im Einsatz.</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
+                {ortsteile.map(item => (
+                    <div style="background: #fff; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px;">
+                        <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">{item.name}</h3>
+                        <p style="color: #555; font-size: 0.95rem; margin: 0;">{item.text}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why-us-section">
+        <div class="container">
+            <h2>Warum Kanal Fuchs für Ihre Kanalreinigung in Usingen?</h2>
+            <div class="why-us-grid">
+                {whyUs.map(item => (
+                    <div class="why-us-item">
+                        <div class="why-us-icon">{item.icon}</div>
+                        <h3>{item.title}</h3>
+                        <p>{item.text}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="background: #fff; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2rem; color: #1B3A52; margin-bottom: 40px;">Häufige Fragen zur Kanalreinigung in Usingen</h2>
+            <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px;">
+                {faq.map(item => (
+                    <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 24px 28px; border-radius: 4px;">
+                        <h3 style="color: #1B3A52; font-size: 1.05rem; margin-bottom: 10px;">{item.question}</h3>
+                        <p style="color: #555; margin: 0;" set:html={item.answer} />
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)}></script>
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <!-- Orange Banner -->
+    <section class="orange-banner">
+        <div class="container">
+            <div class="banner-text">
+                <h2>Kanalreinigung Usingen – Jetzt anfragen!</h2>
+                <p>Rufen Sie uns an: <a href="tel:060038276464" style="color: white; font-weight: 700;">06003 / 8276464</a> oder nutzen Sie unser Kontaktformular – Notdienst 24/7</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="kontakt">
+        <div class="container">
+            <h2>Kanalreinigung Usingen anfragen</h2>
+            <ul style="list-style: none; padding: 0; margin: 0 auto 32px; max-width: 600px; line-height: 1.9; color: #444;">
+                <li><strong style="color: #1B3A52;">Telefon:</strong> <a href="tel:060038276464">06003 / 8276464</a> · Notdienst 24/7</li>
+                <li><strong style="color: #1B3A52;">E-Mail:</strong> <a href="mailto:info@kanal-fuchs.de">info@kanal-fuchs.de</a></li>
+                <li><strong style="color: #1B3A52;">Adresse:</strong> Konrad-Adenauer-Str. 5a, 61191 Rosbach</li>
+                <li><strong style="color: #1B3A52;">Öffnungszeiten:</strong> Mo–Do 07:30–17:00 · Fr 07:30–15:00 · Notdienst 24/7</li>
+            </ul>
+            <div class="contact-wrapper" style="display: flex; justify-content: center;">
+                <div class="contact-form" style="width: 100%; max-width: 600px;">
+                    <form name="kanalreinigung-usingen" method="POST" data-netlify="true">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Kurze Problembeschreibung *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Anfrage senden</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>
