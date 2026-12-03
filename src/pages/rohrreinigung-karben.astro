@@ -1,97 +1,49 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { karben as d } from '../data/rohrreinigung-karben';
 ---
 
 <Layout
-  title="Rohrreinigung Karben – 24/7 Notdienst | Kanal Fuchs"
-  description="Rohrreinigung Karben: Kanal Fuchs ist in 15–30 Min. vor Ort – alle 6 Stadtteile, 24/7 Notdienst, Preis vor Einsatzbeginn. Jetzt anrufen: 06003/8276464"
-  canonical="https://kanal-fuchs.de/rohrreinigung-karben/"
+  title={d.meta.title}
+  description={d.meta.description}
+  canonical={d.meta.canonical}
 >
-
-    <script type="application/ld+json" is:inline>
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Was kostet eine Rohrreinigung in Karben?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Die Kosten hängen vom Befund ab – eine einfache Verstopfung im Innenbereich ist deutlich günstiger als eine Grundleitung mit starken Ablagerungen oder Wurzeleinwuchs. Wir nennen Ihnen den Preis nach der ersten Diagnose vor Ort, bevor wir anfangen."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wie schnell sind Sie in Karben?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Unser Betrieb liegt direkt in der Nähe von Karben. Im Normalfall sind wir innerhalb von 15–30 Minuten bei Ihnen – beim Notdienst auch nachts und an Wochenenden."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kommen Sie auch in alle Karbener Stadtteile?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ja – wir sind in allen sechs Stadtteilen regelmäßig im Einsatz: Klein-Karben, Groß-Karben, Okarben, Petterweil, Rendel und Kloppenheim."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Muss ich für eine Kanalreinigung graben lassen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In den meisten Fällen nicht. Hochdruckspülung und Kamerainspektion funktionieren ohne Erdarbeiten. Auch eine Sanierung machen wir oft grabungslos mit dem Inliner-Verfahren."
-          }
-        }
-      ]
-    }
-    </script>
 
     <!-- Hero Banner -->
     <section style="background: linear-gradient(135deg, #1B3A52 0%, #2a5478 100%); padding: 80px 0 60px; text-align: center;">
         <div class="container">
-            <h1 style="color: #fff; font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">Rohrreinigung Karben – Fachbetrieb in Minuten bei Ihnen</h1>
-            <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px;">Kanalreinigung & Rohrreinigung in Karben. 24/7 Notdienst, kurze Anfahrt, Preis vor Einsatzbeginn</p>
-            <a href="tel:060038276464" style="display: inline-block; background: #E85D1C; color: #fff; padding: 16px 36px; border-radius: 4px; font-weight: 700; font-size: 1.1rem; text-decoration: none;">Jetzt anrufen: 06003/8276464</a>
+            <h1 style="color: #fff; font-size: 2.8rem; margin-bottom: 16px; line-height: 1.2;">{d.hero.heading}</h1>
+            <p style="color: rgba(255,255,255,0.85); font-size: 1.2rem; max-width: 650px; margin: 0 auto 30px;">{d.hero.subtext}</p>
+            <a href={`tel:${d.hero.phone}`} style="display: inline-block; background: #E85D1C; color: #fff; padding: 16px 36px; border-radius: 4px; font-weight: 700; font-size: 1.1rem; text-decoration: none;">Jetzt anrufen: {d.hero.phoneDisplay}</a>
         </div>
     </section>
 
     <!-- Testimonials Slider -->
     <section class="testimonials-slider-section" style="background: #f4f8fb;">
         <div class="container">
-            <h2 class="testimonials-slider-heading" style="color: #1B3A52;">Was Kunden aus Karben sagen</h2>
+            <h2 class="testimonials-slider-heading" style="color: #1B3A52;">{d.reviews.heading}</h2>
             <div class="ts-wrapper">
                 <button class="ts-arrow ts-prev-k" aria-label="Vorherige Bewertung" style="background: rgba(27,58,82,0.08); border-color: rgba(27,58,82,0.3); color: #1B3A52;">&#8249;</button>
                 <div class="ts-track-outer">
                     <div class="ts-track" id="tsTrackKarben">
-                        <div class="ts-card">
-                            <div class="ts-stars">★★★★★</div>
-                            <p class="ts-text">"Sehr zuverlässiger und schneller Service! Das Problem wurde professionell gelöst und alles wurde verständlich erklärt. Ausgezeichnetes Preis-Leistungs-Verhältnis – sehr gerne wieder."</p>
-                            <p class="ts-author">— C. P. · Google-Bewertung</p>
-                        </div>
-                        <div class="ts-card">
-                            <div class="ts-stars">★★★★★</div>
-                            <p class="ts-text">"Sehr freundlicher und schneller Service. Das Problem wurde zuverlässig gelöst, alles lief reibungslos und professionell ab. Man merkt, dass hier Erfahrung dahintersteckt. Der Preis war fair und die Kommunikation ausgezeichnet. Ich kann die Firma auf jeden Fall weiterempfehlen!"</p>
-                            <p class="ts-author">— S. H. · Google-Bewertung</p>
-                        </div>
-                        <div class="ts-card">
-                            <div class="ts-stars">★★★★★</div>
-                            <p class="ts-text">"Wir hatten einen Notfall am Samstag und bekamen hier echte Hilfe. Super freundlich, faire Preise – unsere Leitung und unsere Nerven sind wieder frei. Vielen Dank!"</p>
-                            <p class="ts-author">— J. B. · Google-Bewertung</p>
-                        </div>
+                        {d.reviews.items.map(r => (
+                            <div class="ts-card">
+                                <div class="ts-stars">★★★★★</div>
+                                <p class="ts-text">"{r.text}"</p>
+                                <p class="ts-author">— {r.author} · Google-Bewertung</p>
+                            </div>
+                        ))}
                     </div>
                 </div>
                 <button class="ts-arrow ts-next-k" aria-label="Nächste Bewertung" style="background: rgba(27,58,82,0.08); border-color: rgba(27,58,82,0.3); color: #1B3A52;">&#8250;</button>
             </div>
             <div class="ts-dots" id="tsDotsKarben">
-                <button class="ts-dot active" aria-label="Bewertung 1"></button>
-                <button class="ts-dot" aria-label="Bewertung 2"></button>
-                <button class="ts-dot" aria-label="Bewertung 3"></button>
+                {d.reviews.items.map((_, i) => (
+                    <button class={i === 0 ? 'ts-dot active' : 'ts-dot'} aria-label={`Bewertung ${i + 1}`}></button>
+                ))}
             </div>
             <div style="text-align: center; margin-top: 28px;">
-                <a href="https://maps.app.goo.gl/DbreiUPZS1dt9GUY9" target="_blank" rel="noopener noreferrer" class="ts-google-link" style="border-color: #1B3A52; color: #1B3A52;">
+                <a href={d.reviews.googleLink} target="_blank" rel="noopener noreferrer" class="ts-google-link" style="border-color: #1B3A52; color: #1B3A52;">
                     ★ Alle Bewertungen auf Google ansehen
                 </a>
             </div>
@@ -103,12 +55,15 @@ import Layout from '../layouts/Layout.astro';
         <div class="container">
             <div class="intro-content">
                 <div class="intro-text">
-                    <h2>Rohrreinigung Karben – wir kommen aus der Nachbarschaft</h2>
-                    <p>Karben ist unser direktes Einsatzgebiet – kein anderer Anbieter ist schneller vor Ort. Die sechs Stadtteile Karbens kennen wir gut: In den alten Ortskernen von Okarben und Rendel treffen wir regelmäßig auf Tonrohre aus den 1960ern mit Wurzeleinwuchs und verwitterten Muffenverbindungen. In den neueren Wohngebieten von Klein-Karben und Kloppenheim sind es häufiger Rückstauprobleme an Bodenabläufen und Fehlinstallationen. Das sind keine Vermutungen, das sind Befunde, die wir hier regelmäßig mit der Kamera dokumentieren.</p>
-                    <p>Wir kommen, schauen nach, erklären den Befund und fangen erst an, wenn Sie wissen, was es kostet. Rund um die Uhr erreichbar. Auch Sonntags und an Feiertagen.</p>
+                    <h2>{d.intro.heading}</h2>
+                    {d.intro.paragraphs.map(p => <p set:html={p} />)}
+                    <div style="background: #f4f8fb; border-left: 4px solid #E85D1C; padding: 18px 22px; border-radius: 4px; margin-top: 20px;">
+                        <p style="font-weight: 700; color: #1B3A52; margin: 0 0 6px;">{d.intro.kanalHint.title}</p>
+                        <p style="color: #555; margin: 0; font-size: 0.95rem;">{d.intro.kanalHint.text} <a href={d.intro.kanalHint.link.href} style="color: #E85D1C; font-weight: 600;">{d.intro.kanalHint.link.label}</a></p>
+                    </div>
                 </div>
                 <div class="intro-image">
-                    <img src="/reinigung/rohrreinigung-vorher-nachher.webp" alt="Rohrreinigung Karben – Kanal Fuchs">
+                    <img src={d.intro.image.src} alt={d.intro.image.alt}>
                 </div>
             </div>
         </div>
@@ -118,7 +73,7 @@ import Layout from '../layouts/Layout.astro';
     <section class="black-banner">
         <div class="container">
             <div class="banner-content">
-                <h2>24/7 NOTDIENST KARBEN – BEI VERSTOPFUNG SOFORT ANRUFEN</h2>
+                <h2>{d.blackBanner}</h2>
             </div>
         </div>
     </section>
@@ -126,102 +81,134 @@ import Layout from '../layouts/Layout.astro';
     <!-- Services -->
     <section class="cards-section">
         <div class="container">
-            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 50px;">Unsere Leistungen in Karben</h2>
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">{d.services.heading}</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 50px; color: #555; font-size: 1.05rem;">{d.services.subtext}</p>
             <div class="cards-grid">
-                <div class="card">
-                    <div class="icon">💧</div>
-                    <h3>Rohrreinigung Karben</h3>
-                    <p>Läuft der Abfluss langsam, steht Wasser zurück oder ist das WC komplett blockiert? Verstopfungen entstehen in Karbener Altbauten oft durch jahrzehntelange Fettschichten und eingeengte Querschnitte in alten Tonrohren. Wir prüfen zuerst die Ursache, dann entscheiden wir, ob Spirale oder Hochdruckspülung sinnvoller ist.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🔧</div>
-                    <h3>Kanalreinigung</h3>
-                    <p>Von modernen Kunststoffleitungen in Neubaugebieten bis zu alten Steinzeugkanälen in Okarben und Rendel. Grundleitungen und Außenkanäle, die seit Jahren nicht gewartet wurden, arbeiten oft schon auf halber Kapazität, bevor es zur echten Verstopfung kommt. Mit Hochdrucktechnik stellen wir die volle Durchflusskapazität wieder her und dokumentieren das Ergebnis per Kamera.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🌿</div>
-                    <h3>Wurzelfräsen</h3>
-                    <p>In Karben mit seinem alten Baumbestand und den vielen Privatgärten ist Wurzeleinwuchs im Außenkanal ein häufiges Thema. Wir fräsen Wurzeln aus dem Rohr. Vollständig, ohne zu graben, mit Kameraprüfung.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">📹</div>
-                    <h3>Kamerainspektion</h3>
-                    <p>Ältere Leitungen sollten regelmäßig inspiziert werden – auch ohne akuten Schaden. Unsere Kamera zeigt den Istzustand live und liefert ein vollständiges Protokoll.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🛠️</div>
-                    <h3>Kanalsanierung</h3>
-                    <p>Bei Rissen, Versatz oder undichten Muffen muss heute niemand mehr den Garten aufgraben. Das grabungslose Inliner-Verfahren dichtet die Leitung von innen ab – mit einer Nutzungsdauer von mehreren Jahrzehnten.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🚨</div>
-                    <h3>24h Notdienst</h3>
-                    <p>Kurze Anfahrtswege bedeuten schnellste Reaktionszeiten – auch mitten in der Nacht oder am Wochenende.</p>
-                </div>
+                {d.services.cards.map(card => (
+                    <div class="card">
+                        <div class="icon">{card.icon}</div>
+                        <h3>{card.title}</h3>
+                        <p set:html={card.text} />
+                        {card.link && (
+                            <a href={card.link.href} style="display: inline-block; margin-top: 12px; color: #E85D1C; font-weight: 600; text-decoration: none;">{card.link.label}</a>
+                        )}
+                    </div>
+                ))}
             </div>
         </div>
     </section>
 
-    <!-- Why Us -->
-    <section class="why-us-section">
+    <!-- Methoden -->
+    <section style="background: #1B3A52; padding: 60px 0;">
         <div class="container">
-            <h2>Warum Kanal Fuchs für Karben?</h2>
-            <div class="why-us-grid">
-                <div class="why-us-item">
-                    <div class="why-us-icon">📍</div>
-                    <h3>5 Minuten Anfahrt</h3>
-                    <p>Karben ist unser direktes Einsatzgebiet. Bei einem Notfall sind wir schneller da als jeder Anbieter aus dem Ballungsraum.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">🔍</div>
-                    <h3>Altbau-Erfahrung</h3>
-                    <p>Tonrohre und Steinzeugleitungen aus den 60er und 70er Jahren kennen wir genau: typische Schadensbilder, kritische Schwachstellen, sinnvolle Sanierungswege.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">💶</div>
-                    <h3>Preis vor Einsatzbeginn</h3>
-                    <p>Wir schauen uns den Befund an und nennen Ihnen den konkreten Preis, bevor wir anfangen. Keine Nachforderungen.</p>
-                </div>
-                <div class="why-us-item">
-                    <div class="why-us-icon">📋</div>
-                    <h3>Dokumentiertes Ergebnis</h3>
-                    <p>Jeder Einsatz endet mit einem Protokoll: was wir gefunden haben, was wir gemacht haben, wie die Leitung jetzt aussieht.</p>
-                </div>
+            <div style="max-width: 760px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                <h2 style="color: #fff; font-size: 2rem; margin-bottom: 20px; text-align: center;">{d.methods.heading}</h2>
+                <p style="line-height: 1.8; margin: 0 0 20px;" set:html={d.methods.intro} />
+                <ul style="list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 12px;">
+                    {d.methods.items.map(item => (
+                        <li style="background: rgba(255,255,255,0.08); border-left: 4px solid #E85D1C; padding: 14px 18px; border-radius: 4px;"><strong style="color: #fff;">{item.title}</strong> – {item.text}</li>
+                    ))}
+                </ul>
+                <p style="line-height: 1.8; margin: 0;">{d.methods.outro}</p>
             </div>
         </div>
     </section>
+
+    <!-- Außenbereich -->
+    <section style="background: #f4f8fb; padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">{d.outdoor.heading}</h2>
+            <p style="text-align: center; max-width: 720px; margin: 0 auto 40px; color: #555; font-size: 1.05rem;">{d.outdoor.subtext}</p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
+                {d.outdoor.items.map(item => (
+                    <a href={item.href} style="display: block; background: #fff; border-left: 4px solid #E85D1C; padding: 20px 24px; border-radius: 4px; text-decoration: none;">
+                        <h3 style="color: #1B3A52; font-size: 1.1rem; margin-bottom: 8px;">{item.title} <span style="color: #E85D1C;">→</span></h3>
+                        <p style="color: #555; font-size: 0.95rem; margin: 0;">{item.text}</p>
+                    </a>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Warum Kanal Fuchs -->
+    <section style="background: #fff; padding: 70px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 16px;">{d.whyUs.heading}</h2>
+            {d.whyUs.subtext ? <p style="text-align: center; max-width: 700px; margin: 0 auto 50px; color: #555; font-size: 1.05rem;">{d.whyUs.subtext}</p> : <div style="height: 34px;"></div>}
+            <div class="cards-grid">
+                {d.whyUs.cards.map(card => (
+                    <div class="card">
+                        <div class="icon">{card.icon}</div>
+                        <h3>{card.title}</h3>
+                        <p set:html={card.text} />
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
 
     <!-- FAQ -->
-    <section style="padding: 70px 0; background: #f4f8fb;">
+    <section style="background: #f4f8fb; padding: 70px 0;">
         <div class="container">
-            <h2 style="text-align: center; font-size: 2rem; color: #1B3A52; margin-bottom: 48px;">Häufige Fragen zur Rohrreinigung in Karben</h2>
-            <div style="max-width: 780px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
-                <div style="background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin: 0 0 10px;">Was kostet eine Rohrreinigung in Karben?</h3>
-                    <p style="color: #555; margin: 0; line-height: 1.7;">Die Kosten hängen vom Befund ab – eine einfache Verstopfung im Innenbereich ist deutlich günstiger als eine Grundleitung mit starken Ablagerungen oder Wurzeleinwuchs. Wir nennen Ihnen den Preis nach der ersten Diagnose vor Ort, bevor wir anfangen.</p>
-                </div>
-                <div style="background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin: 0 0 10px;">Wie schnell sind Sie in Karben?</h3>
-                    <p style="color: #555; margin: 0; line-height: 1.7;">Karben liegt direkt in unserem Einsatzgebiet. Im Normalfall sind wir innerhalb von 15–30 Minuten bei Ihnen – beim Notdienst auch nachts und an Wochenenden.</p>
-                </div>
-                <div style="background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin: 0 0 10px;">Kommen Sie auch in alle Karbener Stadtteile?</h3>
-                    <p style="color: #555; margin: 0; line-height: 1.7;">Ja – wir sind in allen sechs Stadtteilen regelmäßig im Einsatz: Klein-Karben, Groß-Karben, Okarben, Petterweil, Rendel und Kloppenheim.</p>
-                </div>
-                <div style="background: #fff; border-radius: 8px; padding: 28px 32px; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-                    <h3 style="color: #1B3A52; font-size: 1.1rem; margin: 0 0 10px;">Muss ich für eine Kanalreinigung graben lassen?</h3>
-                    <p style="color: #555; margin: 0; line-height: 1.7;">In den meisten Fällen nicht. Hochdruckspülung und Kamerainspektion funktionieren ohne Erdarbeiten. Auch eine Sanierung machen wir oft grabungslos mit dem Inliner-Verfahren.</p>
-                </div>
+            <h2 style="text-align: center; font-size: 2.2rem; color: #1B3A52; margin-bottom: 12px;">{d.faq.heading}</h2>
+            {d.faq.subtext ? <p style="text-align: center; max-width: 650px; margin: 0 auto 48px; color: #555; font-size: 1.05rem;">{d.faq.subtext}</p> : <div style="height: 36px;"></div>}
+            <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+                {d.faq.items.map(item => (
+                    <details style="background: #fff; border-radius: 6px; border: 1px solid #e0e8f0; overflow: hidden;">
+                        <summary style="padding: 22px 28px; font-size: 1.1rem; font-weight: 700; color: #1B3A52; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+                            {item.question}
+                            <span style="font-size: 1.4rem; color: #E85D1C; flex-shrink: 0; line-height: 1;">+</span>
+                        </summary>
+                        <div style="padding: 0 28px 22px; color: #444; font-size: 1rem; line-height: 1.7; border-top: 1px solid #e0e8f0;">
+                            <p style="margin: 16px 0 0;" set:html={item.answer} />
+                        </div>
+                    </details>
+                ))}
             </div>
         </div>
     </section>
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": d.faq.items.map(item => ({
+        "@type": "Question",
+        "name": item.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.answer.replace(/<[^>]+>/g, '')
+        }
+      }))
+    })}></script>
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Rohrreinigung Karben",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "Kanal- und Rohrreinigung Fuchs",
+        "telephone": "+4960038276464",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Konrad-Adenauer-Str. 5a",
+          "addressLocality": "Rosbach vor der Höhe",
+          "postalCode": "61191",
+          "addressCountry": "DE"
+        }
+      },
+      "areaServed": { "@type": "City", "name": "Karben" },
+      "serviceType": "Rohrreinigung",
+      "url": d.meta.canonical
+    })}></script>
 
     <!-- Orange Banner -->
     <section class="orange-banner">
         <div class="container">
             <div class="banner-text">
-                <h2>Rohrreinigung Karben – Jetzt anfragen!</h2>
-                <p>Rufen Sie uns an: <a href="tel:060038276464" style="color: white; font-weight: 700;">06003 / 8276464</a> oder nutzen Sie unser Kontaktformular</p>
+                <h2>{d.orangeBanner.heading}</h2>
+                <p>{d.orangeBanner.text} <a href={`tel:${d.orangeBanner.phone}`} style="color: white; font-weight: 700;">{d.orangeBanner.phoneDisplay}</a> {d.orangeBanner.contactLink}</p>
             </div>
         </div>
     </section>
@@ -229,10 +216,15 @@ import Layout from '../layouts/Layout.astro';
     <!-- Contact Section -->
     <section class="contact-section" id="kontakt">
         <div class="container">
-            <h2>Rohrreinigung Karben anfragen</h2>
-            <div class="contact-wrapper">
-                <div class="contact-form">
-                    <form name="rohrreinigung-karben" data-netlify="true">
+            <h2>{d.contact.heading}</h2>
+            <div class="contact-wrapper" style="display: flex; justify-content: center;">
+                <div class="contact-form" style="width: 100%; max-width: 600px;">
+                    <ul style="list-style: none; padding: 0; margin: 0 0 30px; line-height: 1.9; color: #444;">
+                        {d.contact.info.map(row => (
+                            <li><strong style="color: #1B3A52;">{row.label}:</strong> <span set:html={row.html} /></li>
+                        ))}
+                    </ul>
+                    <form name={d.contact.formName} method="POST" data-netlify="true">
                         <div class="form-group">
                             <label for="name">Name *</label>
                             <input type="text" id="name" name="name" required>
@@ -252,33 +244,9 @@ import Layout from '../layouts/Layout.astro';
                         <button type="submit" class="submit-button">Anfrage senden</button>
                     </form>
                 </div>
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">📞</div>
-                        <div class="contact-details">
-                            <h3>Telefon</h3>
-                            <p><a href="tel:060038276464">06003 / 8276464</a><br>Notdienst 24/7</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">✉️</div>
-                        <div class="contact-details">
-                            <h3>E-Mail</h3>
-                            <p><a href="mailto:info@kanal-fuchs.de">info@kanal-fuchs.de</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">📍</div>
-                        <div class="contact-details">
-                            <h3>Adresse</h3>
-                            <p>Konrad-Adenauer-Str. 5a<br>61191 Rosbach</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
-
     <script>
         (function () {
             const track = document.getElementById('tsTrackKarben') as HTMLElement;
