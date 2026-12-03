@@ -44,6 +44,7 @@ const staticPages = [
   { path: '/rohrreinigung-oberursel/',        priority: '0.9', changefreq: 'monthly' },
   { path: '/kanalreinigung-oberursel/',       priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-ockstadt/',         priority: '0.9', changefreq: 'monthly' },
+  { path: '/kanalreinigung-ockstadt/',        priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-offenbach/',        priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-rodheim/',          priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-rosbach/',          priority: '0.9', changefreq: 'monthly' },
