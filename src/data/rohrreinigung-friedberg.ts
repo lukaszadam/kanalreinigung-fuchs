@@ -46,6 +46,7 @@ export const friedberg = {
         icon: "🔧",
         title: "Kanalreinigung",
         text: "In Friedberg treffen wir häufig auf Grundstücke mit langen Außenleitungen, die durch Wurzelwerk oder Jahrzehnte alter Ablagerungen beeinträchtigt sind. Wir reinigen Ihre Kanalabschnitte vom Hausanschluss bis zur Grundstücksgrenze – effizient, mit dokumentiertem Ergebnis und ohne unnötige Folgearbeiten.",
+        link: { href: "/kanalreinigung-friedberg/", label: "Kanalreinigung Friedberg →" },
       },
       {
         icon: "🌿",
