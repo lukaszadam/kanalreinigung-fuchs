@@ -47,6 +47,7 @@ export const neuIsenburg = {
         icon: "💦",
         title: "Grundleitungen und Kanäle reinigen",
         text: "Per Hochdruckspülung bis zum vollen Rohrquerschnitt – vom Hausanschluss bis zum öffentlichen Kanal.",
+        link: { href: "/kanalreinigung-neu-isenburg/", label: "Kanalreinigung Neu-Isenburg →" },
       },
       {
         icon: "📡",
