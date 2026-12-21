@@ -49,6 +49,7 @@ const staticPages = [
   { path: '/rohrreinigung-ockstadt/',         priority: '0.9', changefreq: 'monthly' },
   { path: '/kanalreinigung-ockstadt/',        priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-offenbach/',        priority: '0.9', changefreq: 'monthly' },
+  { path: '/rohrreinigung-raunheim/',         priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-rodheim/',          priority: '0.9', changefreq: 'monthly' },
   { path: '/kanalreinigung-rodheim/',         priority: '0.9', changefreq: 'monthly' },
   { path: '/rohrreinigung-rosbach/',          priority: '0.9', changefreq: 'monthly' },
